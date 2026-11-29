@@ -1,28 +1,5 @@
 {
   "assigned": {
-    "2026-11-14": {
-      "key": "1846-A",
-      "lc_easy": {
-        "id": "1903",
-        "slug": "largest-odd-number-in-string",
-        "tags": [
-          "Math",
-          "String",
-          "Greedy"
-        ],
-        "title": "Largest Odd Number in String",
-        "url": "https://leetcode.com/problems/largest-odd-number-in-string/"
-      },
-      "name": "Rudolph and Cut the Rope ",
-      "rating": 800,
-      "solvers": 35250,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1846/A",
-      "year": 2023
-    },
     "2026-11-15": {
       "key": "2158-A",
       "lc_easy": {
@@ -340,6 +317,27 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1873/A",
       "year": 2023
+    },
+    "2026-11-29": {
+      "key": "1926-B",
+      "lc_easy": {
+        "id": "1313",
+        "slug": "decompress-run-length-encoded-list",
+        "tags": [
+          "Array"
+        ],
+        "title": "Decompress Run-Length Encoded List",
+        "url": "https://leetcode.com/problems/decompress-run-length-encoded-list/"
+      },
+      "name": "Vlad and Shapes",
+      "rating": 800,
+      "solvers": 37292,
+      "tags": [
+        "geometry",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1926/B",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -417,7 +415,8 @@
     "sum-of-variable-length-subarrays",
     "coupon-code-validator",
     "minimum-common-value",
-    "maximum-number-of-words-found-in-sentences"
+    "maximum-number-of-words-found-in-sentences",
+    "decompress-run-length-encoded-list"
   ],
   "sent_keys": [
     "1883-A",
@@ -499,12 +498,10 @@
     "1971-A",
     "2030-B",
     "2098-A",
-    "1873-A"
+    "1873-A",
+    "1926-B"
   ],
   "sent_slots": {
-    "2026-11-14": [
-      8
-    ],
     "2026-11-15": [
       8
     ],
@@ -545,6 +542,9 @@
       8
     ],
     "2026-11-28": [
+      8
+    ],
+    "2026-11-29": [
       8
     ]
   },
