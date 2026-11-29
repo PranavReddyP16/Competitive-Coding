@@ -42,3 +42,4 @@ signed main() {
 // Variant: supports range update with lazy propagation
 // Extension: works with any associative operation
 // Extension: works with any associative operation
+// Updated: simplified merge function
