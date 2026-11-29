@@ -60,3 +60,4 @@ int main() {
 // Tip: can be persistent with path copying
 // Extension: works with any associative operation
 // Added: support for walk/descent queries
+// Extension: works with any associative operation
