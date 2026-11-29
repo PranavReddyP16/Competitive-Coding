@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-14": {
-      "difficulty": "Medium",
-      "id": "1901",
-      "is_daily": false,
-      "slug": "find-a-peak-element-ii",
-      "tags": [
-        "Array",
-        "Binary Search",
-        "Matrix"
-      ],
-      "title": "Find a Peak Element II",
-      "url": "https://leetcode.com/problems/find-a-peak-element-ii/"
-    },
     "2026-11-15": {
       "difficulty": "Medium",
       "id": "1524",
@@ -195,6 +182,20 @@
       ],
       "title": "Maximum Number of Items From Sale II",
       "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"
+    },
+    "2026-11-29": {
+      "difficulty": "Medium",
+      "id": "1992",
+      "is_daily": false,
+      "slug": "find-all-groups-of-farmland",
+      "tags": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "title": "Find All Groups of Farmland",
+      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
     }
   },
   "sent_slugs": [
@@ -277,6 +278,7 @@
     "spiral-matrix-iii",
     "longest-consecutive-sequence",
     "maximum-number-of-items-from-sale-i",
-    "maximum-number-of-items-from-sale-ii"
+    "maximum-number-of-items-from-sale-ii",
+    "find-all-groups-of-farmland"
   ]
 }
