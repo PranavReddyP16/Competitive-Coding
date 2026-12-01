@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-11-16": {
-      "difficulty": "Medium",
-      "id": "3101",
-      "is_daily": false,
-      "slug": "count-alternating-subarrays",
-      "tags": [
-        "Array",
-        "Math"
-      ],
-      "title": "Count Alternating Subarrays",
-      "url": "https://leetcode.com/problems/count-alternating-subarrays/"
-    },
     "2026-11-17": {
       "difficulty": "Medium",
       "id": "3952",
@@ -195,6 +183,24 @@
       ],
       "title": "Apply Discount Every n Orders",
       "url": "https://leetcode.com/problems/apply-discount-every-n-orders/"
+    },
+    "2026-12-01": {
+      "difficulty": "Medium",
+      "id": "1201",
+      "is_daily": true,
+      "slug": "ugly-number-iii",
+      "tags": [
+        "Math",
+        "Binary Search",
+        "Combinatorics",
+        "Number Theory",
+        "Least Common Multiple",
+        "Euclidean Algorithm",
+        "Greatest Common Divisor",
+        "Inclusion-Exclusion Principle"
+      ],
+      "title": "Ugly Number III",
+      "url": "https://leetcode.com/problems/ugly-number-iii/"
     }
   },
   "sent_slugs": [
@@ -279,6 +285,7 @@
     "maximum-number-of-items-from-sale-i",
     "maximum-number-of-items-from-sale-ii",
     "find-all-groups-of-farmland",
-    "apply-discount-every-n-orders"
+    "apply-discount-every-n-orders",
+    "ugly-number-iii"
   ]
 }
