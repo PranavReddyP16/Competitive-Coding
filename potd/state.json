@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-11-16": {
-      "key": "2261-C",
-      "lc_easy": {
-        "id": "1523",
-        "slug": "count-odd-numbers-in-an-interval-range",
-        "tags": [
-          "Math"
-        ],
-        "title": "Count Odd Numbers in an Interval Range",
-        "url": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/"
-      },
-      "name": "I Know About a Million Things",
-      "rating": 1000,
-      "solvers": 9074,
-      "tags": [
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2261/C",
-      "year": 2026
-    },
     "2026-11-17": {
       "key": "1975-B",
       "lc_easy": {
@@ -336,6 +315,31 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2156/A",
       "year": 2025
+    },
+    "2026-12-01": {
+      "key": "1807-C",
+      "lc_easy": {
+        "id": "1175",
+        "slug": "prime-arrangements",
+        "tags": [
+          "Math",
+          "Primality Test",
+          "Sieve Theory",
+          "Prime Number Sieve"
+        ],
+        "title": "Prime Arrangements",
+        "url": "https://leetcode.com/problems/prime-arrangements/"
+      },
+      "name": "Find and Replace",
+      "rating": 800,
+      "solvers": 35233,
+      "tags": [
+        "greedy",
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1807/C",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -415,7 +419,8 @@
     "minimum-common-value",
     "maximum-number-of-words-found-in-sentences",
     "decompress-run-length-encoded-list",
-    "semi-ordered-permutation"
+    "semi-ordered-permutation",
+    "prime-arrangements"
   ],
   "sent_keys": [
     "1883-A",
@@ -499,12 +504,10 @@
     "2098-A",
     "1873-A",
     "1926-B",
-    "2156-A"
+    "2156-A",
+    "1807-C"
   ],
   "sent_slots": {
-    "2026-11-16": [
-      8
-    ],
     "2026-11-17": [
       8
     ],
@@ -545,6 +548,9 @@
       8
     ],
     "2026-11-30": [
+      8
+    ],
+    "2026-12-01": [
       8
     ]
   },
