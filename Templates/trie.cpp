@@ -61,3 +61,4 @@ int main() {
 // Added: support for walk/descent queries
 // Updated: simplified merge function
 // Variant: supports range update with lazy propagation
+// Variant: supports range update with lazy propagation
