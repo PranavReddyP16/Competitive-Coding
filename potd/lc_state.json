@@ -1,19 +1,5 @@
 {
   "assigned": {
-    "2026-11-17": {
-      "difficulty": "Medium",
-      "id": "3952",
-      "is_daily": false,
-      "slug": "maximum-total-value-of-covered-indices",
-      "tags": [
-        "Array",
-        "String",
-        "Dynamic Programming",
-        "Greedy"
-      ],
-      "title": "Maximum Total Value of Covered Indices",
-      "url": "https://leetcode.com/problems/maximum-total-value-of-covered-indices/"
-    },
     "2026-11-18": {
       "difficulty": "Medium",
       "id": "2914",
@@ -201,6 +187,23 @@
       ],
       "title": "Ugly Number III",
       "url": "https://leetcode.com/problems/ugly-number-iii/"
+    },
+    "2026-12-02": {
+      "difficulty": "Medium",
+      "id": "1202",
+      "is_daily": true,
+      "slug": "smallest-string-with-swaps",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Sorting"
+      ],
+      "title": "Smallest String With Swaps",
+      "url": "https://leetcode.com/problems/smallest-string-with-swaps/"
     }
   },
   "sent_slugs": [
@@ -286,6 +289,7 @@
     "maximum-number-of-items-from-sale-ii",
     "find-all-groups-of-farmland",
     "apply-discount-every-n-orders",
-    "ugly-number-iii"
+    "ugly-number-iii",
+    "smallest-string-with-swaps"
   ]
 }
