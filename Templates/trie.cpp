@@ -60,3 +60,4 @@ int main() {
 // Tip: can be persistent with path copying
 // Added: support for walk/descent queries
 // Updated: simplified merge function
+// Variant: supports range update with lazy propagation
