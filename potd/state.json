@@ -1,28 +1,5 @@
 {
   "assigned": {
-    "2026-11-17": {
-      "key": "1975-B",
-      "lc_easy": {
-        "id": "3856",
-        "slug": "trim-trailing-vowels",
-        "tags": [
-          "String"
-        ],
-        "title": "Trim Trailing Vowels",
-        "url": "https://leetcode.com/problems/trim-trailing-vowels/"
-      },
-      "name": "378QAQ and Mocha's Array",
-      "rating": 1000,
-      "solvers": 21496,
-      "tags": [
-        "brute force",
-        "greedy",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1975/B",
-      "year": 2024
-    },
     "2026-11-18": {
       "key": "2078-A",
       "lc_easy": {
@@ -340,6 +317,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1807/C",
       "year": 2023
+    },
+    "2026-12-02": {
+      "key": "1833-A",
+      "lc_easy": {
+        "id": "3038",
+        "slug": "maximum-number-of-operations-with-the-same-score-i",
+        "tags": [
+          "Array",
+          "Simulation"
+        ],
+        "title": "Maximum Number of Operations With the Same Score I",
+        "url": "https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-i/"
+      },
+      "name": "Musical Puzzle",
+      "rating": 800,
+      "solvers": 35749,
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1833/A",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -420,7 +419,8 @@
     "maximum-number-of-words-found-in-sentences",
     "decompress-run-length-encoded-list",
     "semi-ordered-permutation",
-    "prime-arrangements"
+    "prime-arrangements",
+    "maximum-number-of-operations-with-the-same-score-i"
   ],
   "sent_keys": [
     "1883-A",
@@ -505,12 +505,10 @@
     "1873-A",
     "1926-B",
     "2156-A",
-    "1807-C"
+    "1807-C",
+    "1833-A"
   ],
   "sent_slots": {
-    "2026-11-17": [
-      8
-    ],
     "2026-11-18": [
       8
     ],
@@ -551,6 +549,9 @@
       8
     ],
     "2026-12-01": [
+      8
+    ],
+    "2026-12-02": [
       8
     ]
   },
