@@ -1,16 +1,5 @@
 {
   "assigned": {
-    "2026-11-18": {
-      "difficulty": "Medium",
-      "id": "2914",
-      "is_daily": true,
-      "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
-      "tags": [
-        "String"
-      ],
-      "title": "Minimum Number of Changes to Make Binary String Beautiful",
-      "url": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/"
-    },
     "2026-11-19": {
       "difficulty": "Medium",
       "id": "2567",
@@ -204,6 +193,19 @@
       ],
       "title": "Smallest String With Swaps",
       "url": "https://leetcode.com/problems/smallest-string-with-swaps/"
+    },
+    "2026-12-03": {
+      "difficulty": "Medium",
+      "id": "1552",
+      "is_daily": false,
+      "slug": "magnetic-force-between-two-balls",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sorting"
+      ],
+      "title": "Magnetic Force Between Two Balls",
+      "url": "https://leetcode.com/problems/magnetic-force-between-two-balls/"
     }
   },
   "sent_slugs": [
@@ -290,6 +292,7 @@
     "find-all-groups-of-farmland",
     "apply-discount-every-n-orders",
     "ugly-number-iii",
-    "smallest-string-with-swaps"
+    "smallest-string-with-swaps",
+    "magnetic-force-between-two-balls"
   ]
 }
