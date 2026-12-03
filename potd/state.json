@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-11-18": {
-      "key": "2078-A",
-      "lc_easy": {
-        "id": "1886",
-        "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
-        "tags": [
-          "Array",
-          "Matrix"
-        ],
-        "title": "Determine Whether Matrix Can Be Obtained By Rotation",
-        "url": "https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/"
-      },
-      "name": "Final Verdict",
-      "rating": 800,
-      "solvers": 23632,
-      "tags": [
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2078/A",
-      "year": 2025
-    },
     "2026-11-19": {
       "key": "2227-C",
       "lc_easy": {
@@ -339,6 +318,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1833/A",
       "year": 2023
+    },
+    "2026-12-03": {
+      "key": "2112-A",
+      "lc_easy": {
+        "id": "345",
+        "slug": "reverse-vowels-of-a-string",
+        "tags": [
+          "Two Pointers",
+          "String"
+        ],
+        "title": "Reverse Vowels of a String",
+        "url": "https://leetcode.com/problems/reverse-vowels-of-a-string/"
+      },
+      "name": "Race",
+      "rating": 800,
+      "solvers": 30150,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2112/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -420,7 +421,8 @@
     "decompress-run-length-encoded-list",
     "semi-ordered-permutation",
     "prime-arrangements",
-    "maximum-number-of-operations-with-the-same-score-i"
+    "maximum-number-of-operations-with-the-same-score-i",
+    "reverse-vowels-of-a-string"
   ],
   "sent_keys": [
     "1883-A",
@@ -506,12 +508,10 @@
     "1926-B",
     "2156-A",
     "1807-C",
-    "1833-A"
+    "1833-A",
+    "2112-A"
   ],
   "sent_slots": {
-    "2026-11-18": [
-      8
-    ],
     "2026-11-19": [
       8
     ],
@@ -552,6 +552,9 @@
       8
     ],
     "2026-12-02": [
+      8
+    ],
+    "2026-12-03": [
       8
     ]
   },
