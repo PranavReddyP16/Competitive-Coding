@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-11-19": {
-      "key": "2227-C",
-      "lc_easy": {
-        "id": "1640",
-        "slug": "check-array-formation-through-concatenation",
-        "tags": [
-          "Array",
-          "Hash Table"
-        ],
-        "title": "Check Array Formation Through Concatenation",
-        "url": "https://leetcode.com/problems/check-array-formation-through-concatenation/"
-      },
-      "name": "Snowfall",
-      "rating": 800,
-      "solvers": 24295,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2227/C",
-      "year": 2026
-    },
     "2026-11-20": {
       "key": "1894-B",
       "lc_easy": {
@@ -340,6 +318,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2112/A",
       "year": 2025
+    },
+    "2026-12-04": {
+      "key": "1800-C1",
+      "lc_easy": {
+        "id": "2923",
+        "slug": "find-champion-i",
+        "tags": [
+          "Array",
+          "Matrix"
+        ],
+        "title": "Find Champion I",
+        "url": "https://leetcode.com/problems/find-champion-i/"
+      },
+      "name": "Powering the Hero (easy version)",
+      "rating": 1000,
+      "solvers": 28050,
+      "tags": [
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1800/C1",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -422,7 +422,8 @@
     "semi-ordered-permutation",
     "prime-arrangements",
     "maximum-number-of-operations-with-the-same-score-i",
-    "reverse-vowels-of-a-string"
+    "reverse-vowels-of-a-string",
+    "find-champion-i"
   ],
   "sent_keys": [
     "1883-A",
@@ -509,12 +510,10 @@
     "2156-A",
     "1807-C",
     "1833-A",
-    "2112-A"
+    "2112-A",
+    "1800-C1"
   ],
   "sent_slots": {
-    "2026-11-19": [
-      8
-    ],
     "2026-11-20": [
       8
     ],
@@ -555,6 +554,9 @@
       8
     ],
     "2026-12-03": [
+      8
+    ],
+    "2026-12-04": [
       8
     ]
   },
