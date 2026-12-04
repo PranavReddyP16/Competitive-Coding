@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-19": {
-      "difficulty": "Medium",
-      "id": "2567",
-      "is_daily": true,
-      "slug": "minimum-score-by-changing-two-elements",
-      "tags": [
-        "Array",
-        "Greedy",
-        "Sorting"
-      ],
-      "title": "Minimum Score by Changing Two Elements",
-      "url": "https://leetcode.com/problems/minimum-score-by-changing-two-elements/"
-    },
     "2026-11-20": {
       "difficulty": "Medium",
       "id": "1283",
@@ -206,6 +193,18 @@
       ],
       "title": "Magnetic Force Between Two Balls",
       "url": "https://leetcode.com/problems/magnetic-force-between-two-balls/"
+    },
+    "2026-12-04": {
+      "difficulty": "Medium",
+      "id": "2443",
+      "is_daily": false,
+      "slug": "sum-of-number-and-its-reverse",
+      "tags": [
+        "Math",
+        "Enumeration"
+      ],
+      "title": "Sum of Number and Its Reverse",
+      "url": "https://leetcode.com/problems/sum-of-number-and-its-reverse/"
     }
   },
   "sent_slugs": [
@@ -293,6 +292,7 @@
     "apply-discount-every-n-orders",
     "ugly-number-iii",
     "smallest-string-with-swaps",
-    "magnetic-force-between-two-balls"
+    "magnetic-force-between-two-balls",
+    "sum-of-number-and-its-reverse"
   ]
 }
