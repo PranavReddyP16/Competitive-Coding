@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-11-20": {
-      "difficulty": "Medium",
-      "id": "1283",
-      "is_daily": false,
-      "slug": "find-the-smallest-divisor-given-a-threshold",
-      "tags": [
-        "Array",
-        "Binary Search"
-      ],
-      "title": "Find the Smallest Divisor Given a Threshold",
-      "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/"
-    },
     "2026-11-21": {
       "difficulty": "Medium",
       "id": "3331",
@@ -205,6 +193,19 @@
       ],
       "title": "Sum of Number and Its Reverse",
       "url": "https://leetcode.com/problems/sum-of-number-and-its-reverse/"
+    },
+    "2026-12-05": {
+      "difficulty": "Medium",
+      "id": "3561",
+      "is_daily": true,
+      "slug": "resulting-string-after-adjacent-removals",
+      "tags": [
+        "String",
+        "Stack",
+        "Simulation"
+      ],
+      "title": "Resulting String After Adjacent Removals",
+      "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/"
     }
   },
   "sent_slugs": [
@@ -293,6 +294,7 @@
     "ugly-number-iii",
     "smallest-string-with-swaps",
     "magnetic-force-between-two-balls",
-    "sum-of-number-and-its-reverse"
+    "sum-of-number-and-its-reverse",
+    "resulting-string-after-adjacent-removals"
   ]
 }
