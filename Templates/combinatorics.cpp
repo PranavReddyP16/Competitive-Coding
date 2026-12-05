@@ -50,3 +50,4 @@ signed main() {
 // Alternative: iterative implementation for 2x speed
 // Added: support for walk/descent queries
 // Updated: simplified merge function
+// Added: support for walk/descent queries
