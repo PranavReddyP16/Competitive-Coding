@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-11-20": {
-      "key": "1894-B",
-      "lc_easy": {
-        "id": "2325",
-        "slug": "decode-the-message",
-        "tags": [
-          "Hash Table",
-          "String"
-        ],
-        "title": "Decode the Message",
-        "url": "https://leetcode.com/problems/decode-the-message/"
-      },
-      "name": "Two Out of Three",
-      "rating": 1000,
-      "solvers": 18479,
-      "tags": [
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1894/B",
-      "year": 2023
-    },
     "2026-11-21": {
       "key": "1983-A",
       "lc_easy": {
@@ -340,6 +319,27 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1800/C1",
       "year": 2023
+    },
+    "2026-12-05": {
+      "key": "1862-B",
+      "lc_easy": {
+        "id": "3769",
+        "slug": "sort-integers-by-binary-reflection",
+        "tags": [
+          "Array",
+          "Sorting"
+        ],
+        "title": "Sort Integers by Binary Reflection",
+        "url": "https://leetcode.com/problems/sort-integers-by-binary-reflection/"
+      },
+      "name": "Sequence Game",
+      "rating": 800,
+      "solvers": 64046,
+      "tags": [
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1862/B",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -423,7 +423,8 @@
     "prime-arrangements",
     "maximum-number-of-operations-with-the-same-score-i",
     "reverse-vowels-of-a-string",
-    "find-champion-i"
+    "find-champion-i",
+    "sort-integers-by-binary-reflection"
   ],
   "sent_keys": [
     "1883-A",
@@ -511,12 +512,10 @@
     "1807-C",
     "1833-A",
     "2112-A",
-    "1800-C1"
+    "1800-C1",
+    "1862-B"
   ],
   "sent_slots": {
-    "2026-11-20": [
-      8
-    ],
     "2026-11-21": [
       8
     ],
@@ -557,6 +556,9 @@
       8
     ],
     "2026-12-04": [
+      8
+    ],
+    "2026-12-05": [
       8
     ]
   },
