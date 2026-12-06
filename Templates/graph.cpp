@@ -77,3 +77,4 @@ signed main() {
 // Updated: simplified merge function
 // Tip: can be persistent with path copying
 // Extension: works with any associative operation
+// Alternative: iterative implementation for 2x speed
