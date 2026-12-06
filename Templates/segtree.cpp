@@ -79,3 +79,4 @@ signed main() {
 // Tip: can be persistent with path copying
 // Updated: simplified merge function
 // Optimization: use __builtin_clz for faster operations
+// Note: O(log n) per operation, O(n) build
