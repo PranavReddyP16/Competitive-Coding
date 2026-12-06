@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-11-21": {
-      "key": "1983-A",
-      "lc_easy": {
-        "id": "2828",
-        "slug": "check-if-a-string-is-an-acronym-of-words",
-        "tags": [
-          "Array",
-          "String"
-        ],
-        "title": "Check if a String Is an Acronym of Words",
-        "url": "https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/"
-      },
-      "name": "Array Divisibility",
-      "rating": 800,
-      "solvers": 28397,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1983/A",
-      "year": 2024
-    },
     "2026-11-22": {
       "key": "2237-C",
       "lc_easy": {
@@ -340,6 +318,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1862/B",
       "year": 2023
+    },
+    "2026-12-06": {
+      "key": "1890-B",
+      "lc_easy": {
+        "id": "3875",
+        "slug": "construct-uniform-parity-array-i",
+        "tags": [
+          "Array",
+          "Math"
+        ],
+        "title": "Construct Uniform Parity Array I",
+        "url": "https://leetcode.com/problems/construct-uniform-parity-array-i/"
+      },
+      "name": "Qingshan Loves Strings",
+      "rating": 800,
+      "solvers": 19013,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1890/B",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -424,7 +424,8 @@
     "maximum-number-of-operations-with-the-same-score-i",
     "reverse-vowels-of-a-string",
     "find-champion-i",
-    "sort-integers-by-binary-reflection"
+    "sort-integers-by-binary-reflection",
+    "construct-uniform-parity-array-i"
   ],
   "sent_keys": [
     "1883-A",
@@ -513,12 +514,10 @@
     "1833-A",
     "2112-A",
     "1800-C1",
-    "1862-B"
+    "1862-B",
+    "1890-B"
   ],
   "sent_slots": {
-    "2026-11-21": [
-      8
-    ],
     "2026-11-22": [
       8
     ],
@@ -559,6 +558,9 @@
       8
     ],
     "2026-12-05": [
+      8
+    ],
+    "2026-12-06": [
       8
     ]
   },
