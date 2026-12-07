@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-11-22": {
-      "key": "2237-C",
-      "lc_easy": {
-        "id": "1832",
-        "slug": "check-if-the-sentence-is-pangram",
-        "tags": [
-          "Hash Table",
-          "String"
-        ],
-        "title": "Check if the Sentence Is Pangram",
-        "url": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/"
-      },
-      "name": "Duck Surplus",
-      "rating": 1000,
-      "solvers": 17174,
-      "tags": [
-        "binary search",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2237/C",
-      "year": 2026
-    },
     "2026-11-23": {
       "key": "1933-B",
       "lc_easy": {
@@ -340,6 +318,29 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1890/B",
       "year": 2023
+    },
+    "2026-12-07": {
+      "key": "2247-A",
+      "lc_easy": {
+        "id": "3884",
+        "slug": "first-matching-character-from-both-ends",
+        "tags": [
+          "Two Pointers",
+          "String"
+        ],
+        "title": "First Matching Character From Both Ends",
+        "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/"
+      },
+      "name": "Zero Sum",
+      "rating": 800,
+      "solvers": 24043,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2247/A",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -425,7 +426,8 @@
     "reverse-vowels-of-a-string",
     "find-champion-i",
     "sort-integers-by-binary-reflection",
-    "construct-uniform-parity-array-i"
+    "construct-uniform-parity-array-i",
+    "first-matching-character-from-both-ends"
   ],
   "sent_keys": [
     "1883-A",
@@ -515,12 +517,10 @@
     "2112-A",
     "1800-C1",
     "1862-B",
-    "1890-B"
+    "1890-B",
+    "2247-A"
   ],
   "sent_slots": {
-    "2026-11-22": [
-      8
-    ],
     "2026-11-23": [
       8
     ],
@@ -561,6 +561,9 @@
       8
     ],
     "2026-12-06": [
+      8
+    ],
+    "2026-12-07": [
       8
     ]
   },
