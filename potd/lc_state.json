@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-11-22": {
-      "difficulty": "Medium",
-      "id": "3030",
-      "is_daily": false,
-      "slug": "find-the-grid-of-region-average",
-      "tags": [
-        "Array",
-        "Matrix"
-      ],
-      "title": "Find the Grid of Region Average",
-      "url": "https://leetcode.com/problems/find-the-grid-of-region-average/"
-    },
     "2026-11-23": {
       "difficulty": "Medium",
       "id": "1352",
@@ -205,6 +193,19 @@
       ],
       "title": "Minimum Score of a Path Between Two Cities",
       "url": "https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/"
+    },
+    "2026-12-07": {
+      "difficulty": "Medium",
+      "id": "2086",
+      "is_daily": true,
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "tags": [
+        "String",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/"
     }
   },
   "sent_slugs": [
@@ -295,6 +296,7 @@
     "magnetic-force-between-two-balls",
     "sum-of-number-and-its-reverse",
     "resulting-string-after-adjacent-removals",
-    "minimum-score-of-a-path-between-two-cities"
+    "minimum-score-of-a-path-between-two-cities",
+    "minimum-number-of-food-buckets-to-feed-the-hamsters"
   ]
 }
