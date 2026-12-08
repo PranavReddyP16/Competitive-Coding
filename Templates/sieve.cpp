@@ -63,3 +63,4 @@ int main() {
 // Extension: works with any associative operation
 // Alternative: iterative implementation for 2x speed
 // Tip: can be persistent with path copying
+// Added: support for walk/descent queries
