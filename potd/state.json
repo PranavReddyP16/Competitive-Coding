@@ -1,31 +1,5 @@
 {
   "assigned": {
-    "2026-11-23": {
-      "key": "1933-B",
-      "lc_easy": {
-        "id": "2748",
-        "slug": "number-of-beautiful-pairs",
-        "tags": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Counting",
-          "Number Theory"
-        ],
-        "title": "Number of Beautiful Pairs",
-        "url": "https://leetcode.com/problems/number-of-beautiful-pairs/"
-      },
-      "name": "Turtle Math: Fast Three Task",
-      "rating": 800,
-      "solvers": 37759,
-      "tags": [
-        "implementation",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1933/B",
-      "year": 2024
-    },
     "2026-11-24": {
       "key": "2139-B",
       "lc_easy": {
@@ -341,6 +315,33 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2247/A",
       "year": 2026
+    },
+    "2026-12-08": {
+      "key": "2218-A",
+      "lc_easy": {
+        "id": "1979",
+        "slug": "find-greatest-common-divisor-of-array",
+        "tags": [
+          "Array",
+          "Math",
+          "Number Theory",
+          "Euclidean Algorithm",
+          "Greatest Common Divisor"
+        ],
+        "title": "Find Greatest Common Divisor of Array",
+        "url": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/"
+      },
+      "name": "The 67th Integer Problem",
+      "rating": 800,
+      "solvers": 47801,
+      "tags": [
+        "brute force",
+        "games",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2218/A",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -427,7 +428,8 @@
     "find-champion-i",
     "sort-integers-by-binary-reflection",
     "construct-uniform-parity-array-i",
-    "first-matching-character-from-both-ends"
+    "first-matching-character-from-both-ends",
+    "find-greatest-common-divisor-of-array"
   ],
   "sent_keys": [
     "1883-A",
@@ -518,12 +520,10 @@
     "1800-C1",
     "1862-B",
     "1890-B",
-    "2247-A"
+    "2247-A",
+    "2218-A"
   ],
   "sent_slots": {
-    "2026-11-23": [
-      8
-    ],
     "2026-11-24": [
       8
     ],
@@ -564,6 +564,9 @@
       8
     ],
     "2026-12-07": [
+      8
+    ],
+    "2026-12-08": [
       8
     ]
   },
