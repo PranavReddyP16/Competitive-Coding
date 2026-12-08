@@ -1,20 +1,5 @@
 {
   "assigned": {
-    "2026-11-23": {
-      "difficulty": "Medium",
-      "id": "1352",
-      "is_daily": true,
-      "slug": "product-of-the-last-k-numbers",
-      "tags": [
-        "Array",
-        "Math",
-        "Design",
-        "Data Stream",
-        "Prefix Sum"
-      ],
-      "title": "Product of the Last K Numbers",
-      "url": "https://leetcode.com/problems/product-of-the-last-k-numbers/"
-    },
     "2026-11-24": {
       "difficulty": "Medium",
       "id": "2232",
@@ -206,6 +191,18 @@
       ],
       "title": "Minimum Number of Food Buckets to Feed the Hamsters",
       "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/"
+    },
+    "2026-12-08": {
+      "difficulty": "Medium",
+      "id": "2256",
+      "is_daily": true,
+      "slug": "minimum-average-difference",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Minimum Average Difference",
+      "url": "https://leetcode.com/problems/minimum-average-difference/"
     }
   },
   "sent_slugs": [
@@ -297,6 +294,7 @@
     "sum-of-number-and-its-reverse",
     "resulting-string-after-adjacent-removals",
     "minimum-score-of-a-path-between-two-cities",
-    "minimum-number-of-food-buckets-to-feed-the-hamsters"
+    "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "minimum-average-difference"
   ]
 }
