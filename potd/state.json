@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-11-24": {
-      "key": "2139-B",
-      "lc_easy": {
-        "id": "3740",
-        "slug": "minimum-distance-between-three-equal-elements-i",
-        "tags": [
-          "Array",
-          "Hash Table"
-        ],
-        "title": "Minimum Distance Between Three Equal Elements I",
-        "url": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/"
-      },
-      "name": "Cake Collection",
-      "rating": 800,
-      "solvers": 21741,
-      "tags": [
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2139/B",
-      "year": 2025
-    },
     "2026-11-25": {
       "key": "1971-A",
       "lc_easy": {
@@ -342,6 +321,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2218/A",
       "year": 2026
+    },
+    "2026-12-09": {
+      "key": "2072-B",
+      "lc_easy": {
+        "id": "3560",
+        "slug": "find-minimum-log-transportation-cost",
+        "tags": [
+          "Math"
+        ],
+        "title": "Find Minimum Log Transportation Cost",
+        "url": "https://leetcode.com/problems/find-minimum-log-transportation-cost/"
+      },
+      "name": "Having Been a Treasurer in the Past, I Help Goblins Deceive",
+      "rating": 900,
+      "solvers": 32068,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2072/B",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -429,7 +430,8 @@
     "sort-integers-by-binary-reflection",
     "construct-uniform-parity-array-i",
     "first-matching-character-from-both-ends",
-    "find-greatest-common-divisor-of-array"
+    "find-greatest-common-divisor-of-array",
+    "find-minimum-log-transportation-cost"
   ],
   "sent_keys": [
     "1883-A",
@@ -521,12 +523,10 @@
     "1862-B",
     "1890-B",
     "2247-A",
-    "2218-A"
+    "2218-A",
+    "2072-B"
   ],
   "sent_slots": {
-    "2026-11-24": [
-      8
-    ],
     "2026-11-25": [
       8
     ],
@@ -567,6 +567,9 @@
       8
     ],
     "2026-12-08": [
+      8
+    ],
+    "2026-12-09": [
       8
     ]
   },
