@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-11-24": {
-      "difficulty": "Medium",
-      "id": "2232",
-      "is_daily": false,
-      "slug": "minimize-result-by-adding-parentheses-to-expression",
-      "tags": [
-        "String",
-        "Enumeration"
-      ],
-      "title": "Minimize Result by Adding Parentheses to Expression",
-      "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression/"
-    },
     "2026-11-25": {
       "difficulty": "Medium",
       "id": "885",
@@ -203,6 +191,19 @@
       ],
       "title": "Minimum Average Difference",
       "url": "https://leetcode.com/problems/minimum-average-difference/"
+    },
+    "2026-12-09": {
+      "difficulty": "Medium",
+      "id": "62",
+      "is_daily": false,
+      "slug": "unique-paths",
+      "tags": [
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics"
+      ],
+      "title": "Unique Paths",
+      "url": "https://leetcode.com/problems/unique-paths/"
     }
   },
   "sent_slugs": [
@@ -295,6 +296,7 @@
     "resulting-string-after-adjacent-removals",
     "minimum-score-of-a-path-between-two-cities",
     "minimum-number-of-food-buckets-to-feed-the-hamsters",
-    "minimum-average-difference"
+    "minimum-average-difference",
+    "unique-paths"
   ]
 }
