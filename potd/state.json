@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-11-25": {
-      "key": "1971-A",
-      "lc_easy": {
-        "id": "3427",
-        "slug": "sum-of-variable-length-subarrays",
-        "tags": [
-          "Array",
-          "Prefix Sum"
-        ],
-        "title": "Sum of Variable Length Subarrays",
-        "url": "https://leetcode.com/problems/sum-of-variable-length-subarrays/"
-      },
-      "name": "My First Sorting Problem",
-      "rating": 800,
-      "solvers": 63102,
-      "tags": [
-        "implementation",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1971/A",
-      "year": 2024
-    },
     "2026-11-26": {
       "key": "2030-B",
       "lc_easy": {
@@ -343,6 +321,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2072/B",
       "year": 2025
+    },
+    "2026-12-10": {
+      "key": "2040-A",
+      "lc_easy": {
+        "id": "2980",
+        "slug": "check-if-bitwise-or-has-trailing-zeros",
+        "tags": [
+          "Array",
+          "Bit Manipulation"
+        ],
+        "title": "Check if Bitwise OR Has Trailing Zeros",
+        "url": "https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros/"
+      },
+      "name": "Game of Division",
+      "rating": 800,
+      "solvers": 24991,
+      "tags": [
+        "games",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2040/A",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -431,7 +431,8 @@
     "construct-uniform-parity-array-i",
     "first-matching-character-from-both-ends",
     "find-greatest-common-divisor-of-array",
-    "find-minimum-log-transportation-cost"
+    "find-minimum-log-transportation-cost",
+    "check-if-bitwise-or-has-trailing-zeros"
   ],
   "sent_keys": [
     "1883-A",
@@ -524,12 +525,10 @@
     "1890-B",
     "2247-A",
     "2218-A",
-    "2072-B"
+    "2072-B",
+    "2040-A"
   ],
   "sent_slots": {
-    "2026-11-25": [
-      8
-    ],
     "2026-11-26": [
       8
     ],
@@ -570,6 +569,9 @@
       8
     ],
     "2026-12-09": [
+      8
+    ],
+    "2026-12-10": [
       8
     ]
   },
