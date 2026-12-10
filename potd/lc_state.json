@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-25": {
-      "difficulty": "Medium",
-      "id": "885",
-      "is_daily": false,
-      "slug": "spiral-matrix-iii",
-      "tags": [
-        "Array",
-        "Matrix",
-        "Simulation"
-      ],
-      "title": "Spiral Matrix III",
-      "url": "https://leetcode.com/problems/spiral-matrix-iii/"
-    },
     "2026-11-26": {
       "difficulty": "Medium",
       "id": "128",
@@ -204,6 +191,19 @@
       ],
       "title": "Unique Paths",
       "url": "https://leetcode.com/problems/unique-paths/"
+    },
+    "2026-12-10": {
+      "difficulty": "Medium",
+      "id": "2295",
+      "is_daily": true,
+      "slug": "replace-elements-in-an-array",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Simulation"
+      ],
+      "title": "Replace Elements in an Array",
+      "url": "https://leetcode.com/problems/replace-elements-in-an-array/"
     }
   },
   "sent_slugs": [
@@ -297,6 +297,7 @@
     "minimum-score-of-a-path-between-two-cities",
     "minimum-number-of-food-buckets-to-feed-the-hamsters",
     "minimum-average-difference",
-    "unique-paths"
+    "unique-paths",
+    "replace-elements-in-an-array"
   ]
 }
