@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-26": {
-      "difficulty": "Medium",
-      "id": "128",
-      "is_daily": false,
-      "slug": "longest-consecutive-sequence",
-      "tags": [
-        "Array",
-        "Hash Table",
-        "Union-Find"
-      ],
-      "title": "Longest Consecutive Sequence",
-      "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
-    },
     "2026-11-27": {
       "difficulty": "Medium",
       "id": "3946",
@@ -204,6 +191,18 @@
       ],
       "title": "Replace Elements in an Array",
       "url": "https://leetcode.com/problems/replace-elements-in-an-array/"
+    },
+    "2026-12-11": {
+      "difficulty": "Medium",
+      "id": "3983",
+      "is_daily": true,
+      "slug": "subsequence-after-one-replacement",
+      "tags": [
+        "Two Pointers",
+        "String"
+      ],
+      "title": "Subsequence After One Replacement",
+      "url": "https://leetcode.com/problems/subsequence-after-one-replacement/"
     }
   },
   "sent_slugs": [
@@ -298,6 +297,7 @@
     "minimum-number-of-food-buckets-to-feed-the-hamsters",
     "minimum-average-difference",
     "unique-paths",
-    "replace-elements-in-an-array"
+    "replace-elements-in-an-array",
+    "subsequence-after-one-replacement"
   ]
 }
