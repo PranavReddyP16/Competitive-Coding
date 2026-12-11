@@ -1,31 +1,5 @@
 {
   "assigned": {
-    "2026-11-26": {
-      "key": "2030-B",
-      "lc_easy": {
-        "id": "3606",
-        "slug": "coupon-code-validator",
-        "tags": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ],
-        "title": "Coupon Code Validator",
-        "url": "https://leetcode.com/problems/coupon-code-validator/"
-      },
-      "name": "Minimise Oneness",
-      "rating": 800,
-      "solvers": 24341,
-      "tags": [
-        "combinatorics",
-        "constructive algorithms",
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2030/B",
-      "year": 2024
-    },
     "2026-11-27": {
       "key": "2098-A",
       "lc_easy": {
@@ -343,6 +317,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2040/A",
       "year": 2024
+    },
+    "2026-12-11": {
+      "key": "2038-J",
+      "lc_easy": {
+        "id": "501",
+        "slug": "find-mode-in-binary-search-tree",
+        "tags": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Search Tree",
+          "Binary Tree"
+        ],
+        "title": "Find Mode in Binary Search Tree",
+        "url": "https://leetcode.com/problems/find-mode-in-binary-search-tree/"
+      },
+      "name": "Waiting for...",
+      "rating": 800,
+      "solvers": 9222,
+      "tags": [
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2038/J",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -432,7 +430,8 @@
     "first-matching-character-from-both-ends",
     "find-greatest-common-divisor-of-array",
     "find-minimum-log-transportation-cost",
-    "check-if-bitwise-or-has-trailing-zeros"
+    "check-if-bitwise-or-has-trailing-zeros",
+    "find-mode-in-binary-search-tree"
   ],
   "sent_keys": [
     "1883-A",
@@ -526,12 +525,10 @@
     "2247-A",
     "2218-A",
     "2072-B",
-    "2040-A"
+    "2040-A",
+    "2038-J"
   ],
   "sent_slots": {
-    "2026-11-26": [
-      8
-    ],
     "2026-11-27": [
       8
     ],
@@ -572,6 +569,9 @@
       8
     ],
     "2026-12-10": [
+      8
+    ],
+    "2026-12-11": [
       8
     ]
   },
