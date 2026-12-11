@@ -62,3 +62,4 @@ int main() {
 // Alternative: iterative implementation for 2x speed
 // Added: support for walk/descent queries
 // Extension: works with any associative operation
+// Variant: supports range update with lazy propagation
