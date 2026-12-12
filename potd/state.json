@@ -1,29 +1,5 @@
 {
   "assigned": {
-    "2026-11-27": {
-      "key": "2098-A",
-      "lc_easy": {
-        "id": "2540",
-        "slug": "minimum-common-value",
-        "tags": [
-          "Array",
-          "Hash Table",
-          "Two Pointers",
-          "Binary Search"
-        ],
-        "title": "Minimum Common Value",
-        "url": "https://leetcode.com/problems/minimum-common-value/"
-      },
-      "name": "Vadim's Collection",
-      "rating": 800,
-      "solvers": 15100,
-      "tags": [
-        "brute force",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2098/A",
-      "year": 2025
-    },
     "2026-11-28": {
       "key": "1873-A",
       "lc_easy": {
@@ -341,6 +317,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2038/J",
       "year": 2024
+    },
+    "2026-12-12": {
+      "key": "2060-C",
+      "lc_easy": {
+        "id": "724",
+        "slug": "find-pivot-index",
+        "tags": [
+          "Array",
+          "Prefix Sum"
+        ],
+        "title": "Find Pivot Index",
+        "url": "https://leetcode.com/problems/find-pivot-index/"
+      },
+      "name": "Game of Mathletes",
+      "rating": 900,
+      "solvers": 33869,
+      "tags": [
+        "games",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2060/C",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -431,7 +431,8 @@
     "find-greatest-common-divisor-of-array",
     "find-minimum-log-transportation-cost",
     "check-if-bitwise-or-has-trailing-zeros",
-    "find-mode-in-binary-search-tree"
+    "find-mode-in-binary-search-tree",
+    "find-pivot-index"
   ],
   "sent_keys": [
     "1883-A",
@@ -526,12 +527,10 @@
     "2218-A",
     "2072-B",
     "2040-A",
-    "2038-J"
+    "2038-J",
+    "2060-C"
   ],
   "sent_slots": {
-    "2026-11-27": [
-      8
-    ],
     "2026-11-28": [
       8
     ],
@@ -572,6 +571,9 @@
       8
     ],
     "2026-12-11": [
+      8
+    ],
+    "2026-12-12": [
       8
     ]
   },
