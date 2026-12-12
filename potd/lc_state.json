@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-27": {
-      "difficulty": "Medium",
-      "id": "3946",
-      "is_daily": true,
-      "slug": "maximum-number-of-items-from-sale-i",
-      "tags": [
-        "Array",
-        "Dynamic Programming",
-        "Greedy"
-      ],
-      "title": "Maximum Number of Items From Sale I",
-      "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/"
-    },
     "2026-11-28": {
       "difficulty": "Medium",
       "id": "3947",
@@ -203,6 +190,20 @@
       ],
       "title": "Subsequence After One Replacement",
       "url": "https://leetcode.com/problems/subsequence-after-one-replacement/"
+    },
+    "2026-12-12": {
+      "difficulty": "Medium",
+      "id": "3732",
+      "is_daily": true,
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "tags": [
+        "Array",
+        "Math",
+        "Greedy",
+        "Sorting"
+      ],
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/"
     }
   },
   "sent_slugs": [
@@ -298,6 +299,7 @@
     "minimum-average-difference",
     "unique-paths",
     "replace-elements-in-an-array",
-    "subsequence-after-one-replacement"
+    "subsequence-after-one-replacement",
+    "maximum-product-of-three-elements-after-one-replacement"
   ]
 }
