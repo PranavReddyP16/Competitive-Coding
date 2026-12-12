@@ -64,3 +64,4 @@ int main() {
 // Alternative: iterative implementation for 2x speed
 // Tip: can be persistent with path copying
 // Added: support for walk/descent queries
+// Note: O(log n) per operation, O(n) build
