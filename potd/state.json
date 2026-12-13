@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-11-28": {
-      "key": "1873-A",
-      "lc_easy": {
-        "id": "2114",
-        "slug": "maximum-number-of-words-found-in-sentences",
-        "tags": [
-          "Array",
-          "String"
-        ],
-        "title": "Maximum Number of Words Found in Sentences",
-        "url": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/"
-      },
-      "name": "Short Sort",
-      "rating": 800,
-      "solvers": 76155,
-      "tags": [
-        "brute force",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1873/A",
-      "year": 2023
-    },
     "2026-11-29": {
       "key": "1926-B",
       "lc_easy": {
@@ -341,6 +319,29 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2060/C",
       "year": 2025
+    },
+    "2026-12-13": {
+      "key": "2026-A",
+      "lc_easy": {
+        "id": "824",
+        "slug": "goat-latin",
+        "tags": [
+          "String"
+        ],
+        "title": "Goat Latin",
+        "url": "https://leetcode.com/problems/goat-latin/"
+      },
+      "name": "Perpendicular Segments",
+      "rating": 900,
+      "solvers": 20907,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2026/A",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -432,7 +433,8 @@
     "find-minimum-log-transportation-cost",
     "check-if-bitwise-or-has-trailing-zeros",
     "find-mode-in-binary-search-tree",
-    "find-pivot-index"
+    "find-pivot-index",
+    "goat-latin"
   ],
   "sent_keys": [
     "1883-A",
@@ -528,12 +530,10 @@
     "2072-B",
     "2040-A",
     "2038-J",
-    "2060-C"
+    "2060-C",
+    "2026-A"
   ],
   "sent_slots": {
-    "2026-11-28": [
-      8
-    ],
     "2026-11-29": [
       8
     ],
@@ -574,6 +574,9 @@
       8
     ],
     "2026-12-12": [
+      8
+    ],
+    "2026-12-13": [
       8
     ]
   },
