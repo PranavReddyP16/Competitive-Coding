@@ -56,3 +56,4 @@ int main() {
 // Note: O(log n) per operation, O(n) build
 // Optimization: use __builtin_clz for faster operations
 // Added: support for walk/descent queries
+// Added: support for walk/descent queries
