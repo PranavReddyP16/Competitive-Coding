@@ -63,3 +63,4 @@ int main() {
 // Variant: supports range update with lazy propagation
 // Variant: supports range update with lazy propagation
 // Tip: can be persistent with path copying
+// Tip: can be persistent with path copying
