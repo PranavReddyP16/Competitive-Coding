@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-11-29": {
-      "key": "1926-B",
-      "lc_easy": {
-        "id": "1313",
-        "slug": "decompress-run-length-encoded-list",
-        "tags": [
-          "Array"
-        ],
-        "title": "Decompress Run-Length Encoded List",
-        "url": "https://leetcode.com/problems/decompress-run-length-encoded-list/"
-      },
-      "name": "Vlad and Shapes",
-      "rating": 800,
-      "solvers": 37292,
-      "tags": [
-        "geometry",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1926/B",
-      "year": 2024
-    },
     "2026-11-30": {
       "key": "2156-A",
       "lc_easy": {
@@ -342,6 +321,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2026/A",
       "year": 2024
+    },
+    "2026-12-14": {
+      "key": "1861-A",
+      "lc_easy": {
+        "id": "1974",
+        "slug": "minimum-time-to-type-word-using-special-typewriter",
+        "tags": [
+          "String",
+          "Greedy"
+        ],
+        "title": "Minimum Time to Type Word Using Special Typewriter",
+        "url": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/"
+      },
+      "name": "Prime Deletion",
+      "rating": 800,
+      "solvers": 26379,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1861/A",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -434,7 +435,8 @@
     "check-if-bitwise-or-has-trailing-zeros",
     "find-mode-in-binary-search-tree",
     "find-pivot-index",
-    "goat-latin"
+    "goat-latin",
+    "minimum-time-to-type-word-using-special-typewriter"
   ],
   "sent_keys": [
     "1883-A",
@@ -531,12 +533,10 @@
     "2040-A",
     "2038-J",
     "2060-C",
-    "2026-A"
+    "2026-A",
+    "1861-A"
   ],
   "sent_slots": {
-    "2026-11-29": [
-      8
-    ],
     "2026-11-30": [
       8
     ],
@@ -577,6 +577,9 @@
       8
     ],
     "2026-12-13": [
+      8
+    ],
+    "2026-12-14": [
       8
     ]
   },
