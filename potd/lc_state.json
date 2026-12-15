@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-11-30": {
-      "difficulty": "Medium",
-      "id": "1357",
-      "is_daily": true,
-      "slug": "apply-discount-every-n-orders",
-      "tags": [
-        "Array",
-        "Hash Table",
-        "Design"
-      ],
-      "title": "Apply Discount Every n Orders",
-      "url": "https://leetcode.com/problems/apply-discount-every-n-orders/"
-    },
     "2026-12-01": {
       "difficulty": "Medium",
       "id": "1201",
@@ -202,6 +189,20 @@
       ],
       "title": "Maximal Score After Applying K Operations",
       "url": "https://leetcode.com/problems/maximal-score-after-applying-k-operations/"
+    },
+    "2026-12-15": {
+      "difficulty": "Medium",
+      "id": "1992",
+      "is_daily": true,
+      "slug": "find-all-groups-of-farmland",
+      "tags": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "title": "Find All Groups of Farmland",
+      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
     }
   },
   "sent_slugs": [
