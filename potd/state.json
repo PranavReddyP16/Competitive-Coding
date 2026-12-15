@@ -1,28 +1,5 @@
 {
   "assigned": {
-    "2026-11-30": {
-      "key": "2156-A",
-      "lc_easy": {
-        "id": "2717",
-        "slug": "semi-ordered-permutation",
-        "tags": [
-          "Array",
-          "Simulation"
-        ],
-        "title": "Semi-Ordered Permutation",
-        "url": "https://leetcode.com/problems/semi-ordered-permutation/"
-      },
-      "name": "\u0412\u0440\u0435\u043c\u044f \u043f\u0438\u0446\u0446\u044b",
-      "rating": 800,
-      "solvers": 28203,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2156/A",
-      "year": 2025
-    },
     "2026-12-01": {
       "key": "1807-C",
       "lc_easy": {
@@ -343,6 +320,31 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1861/A",
       "year": 2023
+    },
+    "2026-12-15": {
+      "key": "1992-A",
+      "lc_easy": {
+        "id": "3707",
+        "slug": "equal-score-substrings",
+        "tags": [
+          "String",
+          "Prefix Sum"
+        ],
+        "title": "Equal Score Substrings",
+        "url": "https://leetcode.com/problems/equal-score-substrings/"
+      },
+      "name": "Only Pluses",
+      "rating": 800,
+      "solvers": 50993,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1992/A",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -436,7 +438,8 @@
     "find-mode-in-binary-search-tree",
     "find-pivot-index",
     "goat-latin",
-    "minimum-time-to-type-word-using-special-typewriter"
+    "minimum-time-to-type-word-using-special-typewriter",
+    "equal-score-substrings"
   ],
   "sent_keys": [
     "1883-A",
@@ -534,12 +537,10 @@
     "2038-J",
     "2060-C",
     "2026-A",
-    "1861-A"
+    "1861-A",
+    "1992-A"
   ],
   "sent_slots": {
-    "2026-11-30": [
-      8
-    ],
     "2026-12-01": [
       8
     ],
@@ -580,6 +581,9 @@
       8
     ],
     "2026-12-14": [
+      8
+    ],
+    "2026-12-15": [
       8
     ]
   },
