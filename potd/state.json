@@ -1,30 +1,5 @@
 {
   "assigned": {
-    "2026-12-01": {
-      "key": "1807-C",
-      "lc_easy": {
-        "id": "1175",
-        "slug": "prime-arrangements",
-        "tags": [
-          "Math",
-          "Primality Test",
-          "Sieve Theory",
-          "Prime Number Sieve"
-        ],
-        "title": "Prime Arrangements",
-        "url": "https://leetcode.com/problems/prime-arrangements/"
-      },
-      "name": "Find and Replace",
-      "rating": 800,
-      "solvers": 35233,
-      "tags": [
-        "greedy",
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1807/C",
-      "year": 2023
-    },
     "2026-12-02": {
       "key": "1833-A",
       "lc_easy": {
@@ -345,6 +320,33 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1992/A",
       "year": 2024
+    },
+    "2026-12-16": {
+      "key": "1862-A",
+      "lc_easy": {
+        "id": "2389",
+        "slug": "longest-subsequence-with-limited-sum",
+        "tags": [
+          "Array",
+          "Binary Search",
+          "Greedy",
+          "Sorting",
+          "Prefix Sum"
+        ],
+        "title": "Longest Subsequence With Limited Sum",
+        "url": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/"
+      },
+      "name": "Gift Carpet",
+      "rating": 800,
+      "solvers": 37118,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1862/A",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -439,7 +441,8 @@
     "find-pivot-index",
     "goat-latin",
     "minimum-time-to-type-word-using-special-typewriter",
-    "equal-score-substrings"
+    "equal-score-substrings",
+    "longest-subsequence-with-limited-sum"
   ],
   "sent_keys": [
     "1883-A",
@@ -538,12 +541,10 @@
     "2060-C",
     "2026-A",
     "1861-A",
-    "1992-A"
+    "1992-A",
+    "1862-A"
   ],
   "sent_slots": {
-    "2026-12-01": [
-      8
-    ],
     "2026-12-02": [
       8
     ],
@@ -584,6 +585,9 @@
       8
     ],
     "2026-12-15": [
+      8
+    ],
+    "2026-12-16": [
       8
     ]
   },
