@@ -1,23 +1,5 @@
 {
   "assigned": {
-    "2026-12-01": {
-      "difficulty": "Medium",
-      "id": "1201",
-      "is_daily": true,
-      "slug": "ugly-number-iii",
-      "tags": [
-        "Math",
-        "Binary Search",
-        "Combinatorics",
-        "Number Theory",
-        "Least Common Multiple",
-        "Euclidean Algorithm",
-        "Greatest Common Divisor",
-        "Inclusion-Exclusion Principle"
-      ],
-      "title": "Ugly Number III",
-      "url": "https://leetcode.com/problems/ugly-number-iii/"
-    },
     "2026-12-02": {
       "difficulty": "Medium",
       "id": "1202",
@@ -203,6 +185,18 @@
       ],
       "title": "Find All Groups of Farmland",
       "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
+    },
+    "2026-12-16": {
+      "difficulty": "Medium",
+      "id": "3738",
+      "is_daily": true,
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
     }
   },
   "sent_slugs": [
@@ -301,6 +295,7 @@
     "subsequence-after-one-replacement",
     "maximum-product-of-three-elements-after-one-replacement",
     "number-of-boomerangs",
-    "maximal-score-after-applying-k-operations"
+    "maximal-score-after-applying-k-operations",
+    "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
   ]
 }
