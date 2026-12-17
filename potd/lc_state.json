@@ -1,22 +1,5 @@
 {
   "assigned": {
-    "2026-12-02": {
-      "difficulty": "Medium",
-      "id": "1202",
-      "is_daily": true,
-      "slug": "smallest-string-with-swaps",
-      "tags": [
-        "Array",
-        "Hash Table",
-        "String",
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Union-Find",
-        "Sorting"
-      ],
-      "title": "Smallest String With Swaps",
-      "url": "https://leetcode.com/problems/smallest-string-with-swaps/"
-    },
     "2026-12-03": {
       "difficulty": "Medium",
       "id": "1552",
@@ -197,6 +180,18 @@
       ],
       "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
       "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
+    },
+    "2026-12-17": {
+      "difficulty": "Medium",
+      "id": "3872",
+      "is_daily": true,
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "tags": [
+        "Array",
+        "Enumeration"
+      ],
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/"
     }
   },
   "sent_slugs": [
@@ -296,6 +291,7 @@
     "maximum-product-of-three-elements-after-one-replacement",
     "number-of-boomerangs",
     "maximal-score-after-applying-k-operations",
-    "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
+    "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "longest-arithmetic-sequence-after-changing-at-most-one-element"
   ]
 }
