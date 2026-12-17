@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-02": {
-      "key": "1833-A",
-      "lc_easy": {
-        "id": "3038",
-        "slug": "maximum-number-of-operations-with-the-same-score-i",
-        "tags": [
-          "Array",
-          "Simulation"
-        ],
-        "title": "Maximum Number of Operations With the Same Score I",
-        "url": "https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-i/"
-      },
-      "name": "Musical Puzzle",
-      "rating": 800,
-      "solvers": 35749,
-      "tags": [
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1833/A",
-      "year": 2023
-    },
     "2026-12-03": {
       "key": "2112-A",
       "lc_easy": {
@@ -347,6 +325,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1862/A",
       "year": 2023
+    },
+    "2026-12-17": {
+      "key": "2148-A",
+      "lc_easy": {
+        "id": "2399",
+        "slug": "check-distances-between-same-letters",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "String"
+        ],
+        "title": "Check Distances Between Same Letters",
+        "url": "https://leetcode.com/problems/check-distances-between-same-letters/"
+      },
+      "name": "Sublime Sequence",
+      "rating": 800,
+      "solvers": 52017,
+      "tags": [
+        "brute force",
+        "hashing",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2148/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -442,7 +444,8 @@
     "goat-latin",
     "minimum-time-to-type-word-using-special-typewriter",
     "equal-score-substrings",
-    "longest-subsequence-with-limited-sum"
+    "longest-subsequence-with-limited-sum",
+    "check-distances-between-same-letters"
   ],
   "sent_keys": [
     "1883-A",
@@ -542,12 +545,10 @@
     "2026-A",
     "1861-A",
     "1992-A",
-    "1862-A"
+    "1862-A",
+    "2148-A"
   ],
   "sent_slots": {
-    "2026-12-02": [
-      8
-    ],
     "2026-12-03": [
       8
     ],
@@ -588,6 +589,9 @@
       8
     ],
     "2026-12-16": [
+      8
+    ],
+    "2026-12-17": [
       8
     ]
   },
