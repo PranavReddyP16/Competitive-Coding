@@ -61,3 +61,4 @@ signed main() {
 // Optimization: use __builtin_clz for faster operations
 // Extension: works with any associative operation
 // Optimization: use __builtin_clz for faster operations
+// Updated: simplified merge function
