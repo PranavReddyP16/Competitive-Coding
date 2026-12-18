@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-03": {
-      "difficulty": "Medium",
-      "id": "1552",
-      "is_daily": false,
-      "slug": "magnetic-force-between-two-balls",
-      "tags": [
-        "Array",
-        "Binary Search",
-        "Sorting"
-      ],
-      "title": "Magnetic Force Between Two Balls",
-      "url": "https://leetcode.com/problems/magnetic-force-between-two-balls/"
-    },
     "2026-12-04": {
       "difficulty": "Medium",
       "id": "2443",
@@ -192,6 +179,20 @@
       ],
       "title": "Longest Arithmetic Sequence After Changing At Most One Element",
       "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/"
+    },
+    "2026-12-18": {
+      "difficulty": "Medium",
+      "id": "1638",
+      "is_daily": false,
+      "slug": "count-substrings-that-differ-by-one-character",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Enumeration"
+      ],
+      "title": "Count Substrings That Differ by One Character",
+      "url": "https://leetcode.com/problems/count-substrings-that-differ-by-one-character/"
     }
   },
   "sent_slugs": [
@@ -292,6 +293,7 @@
     "number-of-boomerangs",
     "maximal-score-after-applying-k-operations",
     "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
-    "longest-arithmetic-sequence-after-changing-at-most-one-element"
+    "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "count-substrings-that-differ-by-one-character"
   ]
 }
