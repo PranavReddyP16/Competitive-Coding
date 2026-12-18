@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-03": {
-      "key": "2112-A",
-      "lc_easy": {
-        "id": "345",
-        "slug": "reverse-vowels-of-a-string",
-        "tags": [
-          "Two Pointers",
-          "String"
-        ],
-        "title": "Reverse Vowels of a String",
-        "url": "https://leetcode.com/problems/reverse-vowels-of-a-string/"
-      },
-      "name": "Race",
-      "rating": 800,
-      "solvers": 30150,
-      "tags": [
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2112/A",
-      "year": 2025
-    },
     "2026-12-04": {
       "key": "1800-C1",
       "lc_easy": {
@@ -349,6 +327,25 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2148/A",
       "year": 2025
+    },
+    "2026-12-18": {
+      "key": "1816-B",
+      "lc_easy": {
+        "id": "4125",
+        "slug": "find-the-mirror-exception",
+        "tags": [],
+        "title": "Find the Mirror Exception",
+        "url": "https://leetcode.com/problems/find-the-mirror-exception/"
+      },
+      "name": "Grid Reconstruction",
+      "rating": 1000,
+      "solvers": 17035,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1816/B",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -445,7 +442,8 @@
     "minimum-time-to-type-word-using-special-typewriter",
     "equal-score-substrings",
     "longest-subsequence-with-limited-sum",
-    "check-distances-between-same-letters"
+    "check-distances-between-same-letters",
+    "find-the-mirror-exception"
   ],
   "sent_keys": [
     "1883-A",
@@ -546,12 +544,10 @@
     "1861-A",
     "1992-A",
     "1862-A",
-    "2148-A"
+    "2148-A",
+    "1816-B"
   ],
   "sent_slots": {
-    "2026-12-03": [
-      8
-    ],
     "2026-12-04": [
       8
     ],
@@ -592,6 +588,9 @@
       8
     ],
     "2026-12-17": [
+      8
+    ],
+    "2026-12-18": [
       8
     ]
   },
