@@ -54,3 +54,4 @@ signed main() {
 // Updated: simplified merge function
 // Extension: works with any associative operation
 // Note: O(log n) per operation, O(n) build
+// Added: support for walk/descent queries
