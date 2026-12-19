@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-12-04": {
-      "difficulty": "Medium",
-      "id": "2443",
-      "is_daily": false,
-      "slug": "sum-of-number-and-its-reverse",
-      "tags": [
-        "Math",
-        "Enumeration"
-      ],
-      "title": "Sum of Number and Its Reverse",
-      "url": "https://leetcode.com/problems/sum-of-number-and-its-reverse/"
-    },
     "2026-12-05": {
       "difficulty": "Medium",
       "id": "3561",
@@ -193,6 +181,19 @@
       ],
       "title": "Count Substrings That Differ by One Character",
       "url": "https://leetcode.com/problems/count-substrings-that-differ-by-one-character/"
+    },
+    "2026-12-19": {
+      "difficulty": "Medium",
+      "id": "2064",
+      "is_daily": false,
+      "slug": "minimized-maximum-of-products-distributed-to-any-store",
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Greedy"
+      ],
+      "title": "Minimized Maximum of Products Distributed to Any Store",
+      "url": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/"
     }
   },
   "sent_slugs": [
@@ -294,6 +295,7 @@
     "maximal-score-after-applying-k-operations",
     "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
     "longest-arithmetic-sequence-after-changing-at-most-one-element",
-    "count-substrings-that-differ-by-one-character"
+    "count-substrings-that-differ-by-one-character",
+    "minimized-maximum-of-products-distributed-to-any-store"
   ]
 }
