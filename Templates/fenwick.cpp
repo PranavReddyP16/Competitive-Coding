@@ -53,3 +53,4 @@ signed main() {
 // Added: support for walk/descent queries
 // Optimization: use __builtin_clz for faster operations
 // Extension: works with any associative operation
+// Extension: works with any associative operation
