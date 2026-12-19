@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-04": {
-      "key": "1800-C1",
-      "lc_easy": {
-        "id": "2923",
-        "slug": "find-champion-i",
-        "tags": [
-          "Array",
-          "Matrix"
-        ],
-        "title": "Find Champion I",
-        "url": "https://leetcode.com/problems/find-champion-i/"
-      },
-      "name": "Powering the Hero (easy version)",
-      "rating": 1000,
-      "solvers": 28050,
-      "tags": [
-        "data structures",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1800/C1",
-      "year": 2023
-    },
     "2026-12-05": {
       "key": "1862-B",
       "lc_easy": {
@@ -346,6 +324,31 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1816/B",
       "year": 2023
+    },
+    "2026-12-19": {
+      "key": "2140-B",
+      "lc_easy": {
+        "id": "2441",
+        "slug": "largest-positive-integer-that-exists-with-its-negative",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "Two Pointers",
+          "Sorting"
+        ],
+        "title": "Largest Positive Integer That Exists With Its Negative",
+        "url": "https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/"
+      },
+      "name": "Another Divisibility Problem",
+      "rating": 900,
+      "solvers": 23992,
+      "tags": [
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2140/B",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -443,7 +446,8 @@
     "equal-score-substrings",
     "longest-subsequence-with-limited-sum",
     "check-distances-between-same-letters",
-    "find-the-mirror-exception"
+    "find-the-mirror-exception",
+    "largest-positive-integer-that-exists-with-its-negative"
   ],
   "sent_keys": [
     "1883-A",
@@ -545,12 +549,10 @@
     "1992-A",
     "1862-A",
     "2148-A",
-    "1816-B"
+    "1816-B",
+    "2140-B"
   ],
   "sent_slots": {
-    "2026-12-04": [
-      8
-    ],
     "2026-12-05": [
       8
     ],
@@ -591,6 +593,9 @@
       8
     ],
     "2026-12-18": [
+      8
+    ],
+    "2026-12-19": [
       8
     ]
   },
