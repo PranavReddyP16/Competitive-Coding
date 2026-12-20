@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-05": {
-      "difficulty": "Medium",
-      "id": "3561",
-      "is_daily": true,
-      "slug": "resulting-string-after-adjacent-removals",
-      "tags": [
-        "String",
-        "Stack",
-        "Simulation"
-      ],
-      "title": "Resulting String After Adjacent Removals",
-      "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/"
-    },
     "2026-12-06": {
       "difficulty": "Medium",
       "id": "2492",
@@ -194,6 +181,19 @@
       ],
       "title": "Minimized Maximum of Products Distributed to Any Store",
       "url": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/"
+    },
+    "2026-12-20": {
+      "difficulty": "Medium",
+      "id": "2104",
+      "is_daily": true,
+      "slug": "sum-of-subarray-ranges",
+      "tags": [
+        "Array",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "title": "Sum of Subarray Ranges",
+      "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
     }
   },
   "sent_slugs": [
@@ -296,6 +296,7 @@
     "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
     "longest-arithmetic-sequence-after-changing-at-most-one-element",
     "count-substrings-that-differ-by-one-character",
-    "minimized-maximum-of-products-distributed-to-any-store"
+    "minimized-maximum-of-products-distributed-to-any-store",
+    "sum-of-subarray-ranges"
   ]
 }
