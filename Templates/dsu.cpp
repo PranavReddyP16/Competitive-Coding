@@ -64,3 +64,4 @@ int main() {
 // Extension: works with any associative operation
 // Variant: supports range update with lazy propagation
 // Alternative: iterative implementation for 2x speed
+// Note: O(log n) per operation, O(n) build
