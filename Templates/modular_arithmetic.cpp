@@ -59,3 +59,4 @@ signed main() {
 // Variant: supports range update with lazy propagation
 // Variant: supports range update with lazy propagation
 // Updated: simplified merge function
+// Note: O(log n) per operation, O(n) build
