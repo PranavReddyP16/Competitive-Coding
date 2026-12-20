@@ -1,26 +1,5 @@
 {
   "assigned": {
-    "2026-12-05": {
-      "key": "1862-B",
-      "lc_easy": {
-        "id": "3769",
-        "slug": "sort-integers-by-binary-reflection",
-        "tags": [
-          "Array",
-          "Sorting"
-        ],
-        "title": "Sort Integers by Binary Reflection",
-        "url": "https://leetcode.com/problems/sort-integers-by-binary-reflection/"
-      },
-      "name": "Sequence Game",
-      "rating": 800,
-      "solvers": 64046,
-      "tags": [
-        "constructive algorithms"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1862/B",
-      "year": 2023
-    },
     "2026-12-06": {
       "key": "1890-B",
       "lc_easy": {
@@ -349,6 +328,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2140/B",
       "year": 2025
+    },
+    "2026-12-20": {
+      "key": "2208-A",
+      "lc_easy": {
+        "id": "2409",
+        "slug": "count-days-spent-together",
+        "tags": [
+          "Math",
+          "String"
+        ],
+        "title": "Count Days Spent Together",
+        "url": "https://leetcode.com/problems/count-days-spent-together/"
+      },
+      "name": "Bingo Candies",
+      "rating": 800,
+      "solvers": 22859,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2208/A",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -447,7 +448,8 @@
     "longest-subsequence-with-limited-sum",
     "check-distances-between-same-letters",
     "find-the-mirror-exception",
-    "largest-positive-integer-that-exists-with-its-negative"
+    "largest-positive-integer-that-exists-with-its-negative",
+    "count-days-spent-together"
   ],
   "sent_keys": [
     "1883-A",
@@ -550,12 +552,10 @@
     "1862-A",
     "2148-A",
     "1816-B",
-    "2140-B"
+    "2140-B",
+    "2208-A"
   ],
   "sent_slots": {
-    "2026-12-05": [
-      8
-    ],
     "2026-12-06": [
       8
     ],
@@ -596,6 +596,9 @@
       8
     ],
     "2026-12-19": [
+      8
+    ],
+    "2026-12-20": [
       8
     ]
   },
