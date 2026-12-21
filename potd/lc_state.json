@@ -1,19 +1,5 @@
 {
   "assigned": {
-    "2026-12-06": {
-      "difficulty": "Medium",
-      "id": "2492",
-      "is_daily": false,
-      "slug": "minimum-score-of-a-path-between-two-cities",
-      "tags": [
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Union-Find",
-        "Graph Theory"
-      ],
-      "title": "Minimum Score of a Path Between Two Cities",
-      "url": "https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/"
-    },
     "2026-12-07": {
       "difficulty": "Medium",
       "id": "2086",
@@ -194,6 +180,18 @@
       ],
       "title": "Sum of Subarray Ranges",
       "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
+    },
+    "2026-12-21": {
+      "difficulty": "Medium",
+      "id": "2943",
+      "is_daily": false,
+      "slug": "maximize-area-of-square-hole-in-grid",
+      "tags": [
+        "Array",
+        "Sorting"
+      ],
+      "title": "Maximize Area of Square Hole in Grid",
+      "url": "https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/"
     }
   },
   "sent_slugs": [
@@ -297,6 +295,7 @@
     "longest-arithmetic-sequence-after-changing-at-most-one-element",
     "count-substrings-that-differ-by-one-character",
     "minimized-maximum-of-products-distributed-to-any-store",
-    "sum-of-subarray-ranges"
+    "sum-of-subarray-ranges",
+    "maximize-area-of-square-hole-in-grid"
   ]
 }
