@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-06": {
-      "key": "1890-B",
-      "lc_easy": {
-        "id": "3875",
-        "slug": "construct-uniform-parity-array-i",
-        "tags": [
-          "Array",
-          "Math"
-        ],
-        "title": "Construct Uniform Parity Array I",
-        "url": "https://leetcode.com/problems/construct-uniform-parity-array-i/"
-      },
-      "name": "Qingshan Loves Strings",
-      "rating": 800,
-      "solvers": 19013,
-      "tags": [
-        "constructive algorithms",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1890/B",
-      "year": 2023
-    },
     "2026-12-07": {
       "key": "2247-A",
       "lc_easy": {
@@ -350,6 +328,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2208/A",
       "year": 2026
+    },
+    "2026-12-21": {
+      "key": "2284-A1",
+      "lc_easy": {
+        "id": "953",
+        "slug": "verifying-an-alien-dictionary",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "String"
+        ],
+        "title": "Verifying an Alien Dictionary",
+        "url": "https://leetcode.com/problems/verifying-an-alien-dictionary/"
+      },
+      "name": "15K4JR3B (Easy Version)",
+      "rating": 800,
+      "solvers": 13414,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2284/A1",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -449,7 +451,8 @@
     "check-distances-between-same-letters",
     "find-the-mirror-exception",
     "largest-positive-integer-that-exists-with-its-negative",
-    "count-days-spent-together"
+    "count-days-spent-together",
+    "verifying-an-alien-dictionary"
   ],
   "sent_keys": [
     "1883-A",
@@ -553,12 +556,10 @@
     "2148-A",
     "1816-B",
     "2140-B",
-    "2208-A"
+    "2208-A",
+    "2284-A1"
   ],
   "sent_slots": {
-    "2026-12-06": [
-      8
-    ],
     "2026-12-07": [
       8
     ],
@@ -599,6 +600,9 @@
       8
     ],
     "2026-12-20": [
+      8
+    ],
+    "2026-12-21": [
       8
     ]
   },
