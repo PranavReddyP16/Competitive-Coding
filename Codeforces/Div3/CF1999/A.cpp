@@ -6,3 +6,4 @@ signed main(){int t;cin>>t;while(t--)solve();}
 // 0773000
 // 2910
 // 5812
+// refactored: simplified main logic
