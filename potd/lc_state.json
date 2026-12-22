@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-07": {
-      "difficulty": "Medium",
-      "id": "2086",
-      "is_daily": true,
-      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
-      "tags": [
-        "String",
-        "Dynamic Programming",
-        "Greedy"
-      ],
-      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-      "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/"
-    },
     "2026-12-08": {
       "difficulty": "Medium",
       "id": "2256",
@@ -192,6 +179,19 @@
       ],
       "title": "Maximize Area of Square Hole in Grid",
       "url": "https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/"
+    },
+    "2026-12-22": {
+      "difficulty": "Medium",
+      "id": "986",
+      "is_daily": false,
+      "slug": "interval-list-intersections",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sweep Line"
+      ],
+      "title": "Interval List Intersections",
+      "url": "https://leetcode.com/problems/interval-list-intersections/"
     }
   },
   "sent_slugs": [
@@ -296,6 +296,7 @@
     "count-substrings-that-differ-by-one-character",
     "minimized-maximum-of-products-distributed-to-any-store",
     "sum-of-subarray-ranges",
-    "maximize-area-of-square-hole-in-grid"
+    "maximize-area-of-square-hole-in-grid",
+    "interval-list-intersections"
   ]
 }
