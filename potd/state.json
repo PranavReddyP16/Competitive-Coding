@@ -1,28 +1,5 @@
 {
   "assigned": {
-    "2026-12-07": {
-      "key": "2247-A",
-      "lc_easy": {
-        "id": "3884",
-        "slug": "first-matching-character-from-both-ends",
-        "tags": [
-          "Two Pointers",
-          "String"
-        ],
-        "title": "First Matching Character From Both Ends",
-        "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/"
-      },
-      "name": "Zero Sum",
-      "rating": 800,
-      "solvers": 24043,
-      "tags": [
-        "constructive algorithms",
-        "dp",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2247/A",
-      "year": 2026
-    },
     "2026-12-08": {
       "key": "2218-A",
       "lc_easy": {
@@ -352,6 +329,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2284/A1",
       "year": 2026
+    },
+    "2026-12-22": {
+      "key": "2164-A",
+      "lc_easy": {
+        "id": "1342",
+        "slug": "number-of-steps-to-reduce-a-number-to-zero",
+        "tags": [
+          "Math",
+          "Bit Manipulation"
+        ],
+        "title": "Number of Steps to Reduce a Number to Zero",
+        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/"
+      },
+      "name": "Sequence Game",
+      "rating": 800,
+      "solvers": 23924,
+      "tags": [
+        "brute force",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2164/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -452,7 +451,8 @@
     "find-the-mirror-exception",
     "largest-positive-integer-that-exists-with-its-negative",
     "count-days-spent-together",
-    "verifying-an-alien-dictionary"
+    "verifying-an-alien-dictionary",
+    "number-of-steps-to-reduce-a-number-to-zero"
   ],
   "sent_keys": [
     "1883-A",
@@ -557,12 +557,10 @@
     "1816-B",
     "2140-B",
     "2208-A",
-    "2284-A1"
+    "2284-A1",
+    "2164-A"
   ],
   "sent_slots": {
-    "2026-12-07": [
-      8
-    ],
     "2026-12-08": [
       8
     ],
@@ -603,6 +601,9 @@
       8
     ],
     "2026-12-21": [
+      8
+    ],
+    "2026-12-22": [
       8
     ]
   },
