@@ -1,32 +1,5 @@
 {
   "assigned": {
-    "2026-12-08": {
-      "key": "2218-A",
-      "lc_easy": {
-        "id": "1979",
-        "slug": "find-greatest-common-divisor-of-array",
-        "tags": [
-          "Array",
-          "Math",
-          "Number Theory",
-          "Euclidean Algorithm",
-          "Greatest Common Divisor"
-        ],
-        "title": "Find Greatest Common Divisor of Array",
-        "url": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/"
-      },
-      "name": "The 67th Integer Problem",
-      "rating": 800,
-      "solvers": 47801,
-      "tags": [
-        "brute force",
-        "games",
-        "implementation",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2218/A",
-      "year": 2026
-    },
     "2026-12-09": {
       "key": "2072-B",
       "lc_easy": {
@@ -351,6 +324,32 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2164/A",
       "year": 2025
+    },
+    "2026-12-23": {
+      "key": "2156-B",
+      "lc_easy": {
+        "id": "1160",
+        "slug": "find-words-that-can-be-formed-by-characters",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Counting"
+        ],
+        "title": "Find Words That Can Be Formed by Characters",
+        "url": "https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/"
+      },
+      "name": "Strange Machine",
+      "rating": 1000,
+      "solvers": 22266,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2156/B",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -452,7 +451,8 @@
     "largest-positive-integer-that-exists-with-its-negative",
     "count-days-spent-together",
     "verifying-an-alien-dictionary",
-    "number-of-steps-to-reduce-a-number-to-zero"
+    "number-of-steps-to-reduce-a-number-to-zero",
+    "find-words-that-can-be-formed-by-characters"
   ],
   "sent_keys": [
     "1883-A",
@@ -558,12 +558,10 @@
     "2140-B",
     "2208-A",
     "2284-A1",
-    "2164-A"
+    "2164-A",
+    "2156-B"
   ],
   "sent_slots": {
-    "2026-12-08": [
-      8
-    ],
     "2026-12-09": [
       8
     ],
@@ -604,6 +602,9 @@
       8
     ],
     "2026-12-22": [
+      8
+    ],
+    "2026-12-23": [
       8
     ]
   },
