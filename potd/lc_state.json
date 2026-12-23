@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-12-08": {
-      "difficulty": "Medium",
-      "id": "2256",
-      "is_daily": true,
-      "slug": "minimum-average-difference",
-      "tags": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "title": "Minimum Average Difference",
-      "url": "https://leetcode.com/problems/minimum-average-difference/"
-    },
     "2026-12-09": {
       "difficulty": "Medium",
       "id": "62",
@@ -192,6 +180,19 @@
       ],
       "title": "Interval List Intersections",
       "url": "https://leetcode.com/problems/interval-list-intersections/"
+    },
+    "2026-12-23": {
+      "difficulty": "Medium",
+      "id": "3776",
+      "is_daily": false,
+      "slug": "minimum-moves-to-balance-circular-array",
+      "tags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "title": "Minimum Moves to Balance Circular Array",
+      "url": "https://leetcode.com/problems/minimum-moves-to-balance-circular-array/"
     }
   },
   "sent_slugs": [
@@ -297,6 +298,7 @@
     "minimized-maximum-of-products-distributed-to-any-store",
     "sum-of-subarray-ranges",
     "maximize-area-of-square-hole-in-grid",
-    "interval-list-intersections"
+    "interval-list-intersections",
+    "minimum-moves-to-balance-circular-array"
   ]
 }
