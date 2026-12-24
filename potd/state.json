@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-09": {
-      "key": "2072-B",
-      "lc_easy": {
-        "id": "3560",
-        "slug": "find-minimum-log-transportation-cost",
-        "tags": [
-          "Math"
-        ],
-        "title": "Find Minimum Log Transportation Cost",
-        "url": "https://leetcode.com/problems/find-minimum-log-transportation-cost/"
-      },
-      "name": "Having Been a Treasurer in the Past, I Help Goblins Deceive",
-      "rating": 900,
-      "solvers": 32068,
-      "tags": [
-        "combinatorics",
-        "constructive algorithms",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2072/B",
-      "year": 2025
-    },
     "2026-12-10": {
       "key": "2040-A",
       "lc_easy": {
@@ -350,6 +328,29 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2156/B",
       "year": 2025
+    },
+    "2026-12-24": {
+      "key": "2167-A",
+      "lc_easy": {
+        "id": "412",
+        "slug": "fizz-buzz",
+        "tags": [
+          "Math",
+          "String",
+          "Simulation"
+        ],
+        "title": "Fizz Buzz",
+        "url": "https://leetcode.com/problems/fizz-buzz/"
+      },
+      "name": "Square?",
+      "rating": 800,
+      "solvers": 66310,
+      "tags": [
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2167/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -452,7 +453,8 @@
     "count-days-spent-together",
     "verifying-an-alien-dictionary",
     "number-of-steps-to-reduce-a-number-to-zero",
-    "find-words-that-can-be-formed-by-characters"
+    "find-words-that-can-be-formed-by-characters",
+    "fizz-buzz"
   ],
   "sent_keys": [
     "1883-A",
@@ -559,12 +561,10 @@
     "2208-A",
     "2284-A1",
     "2164-A",
-    "2156-B"
+    "2156-B",
+    "2167-A"
   ],
   "sent_slots": {
-    "2026-12-09": [
-      8
-    ],
     "2026-12-10": [
       8
     ],
@@ -605,6 +605,9 @@
       8
     ],
     "2026-12-23": [
+      8
+    ],
+    "2026-12-24": [
       8
     ]
   },
