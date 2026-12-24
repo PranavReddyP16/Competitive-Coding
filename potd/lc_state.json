@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-09": {
-      "difficulty": "Medium",
-      "id": "62",
-      "is_daily": false,
-      "slug": "unique-paths",
-      "tags": [
-        "Math",
-        "Dynamic Programming",
-        "Combinatorics"
-      ],
-      "title": "Unique Paths",
-      "url": "https://leetcode.com/problems/unique-paths/"
-    },
     "2026-12-10": {
       "difficulty": "Medium",
       "id": "2295",
@@ -193,6 +180,18 @@
       ],
       "title": "Minimum Moves to Balance Circular Array",
       "url": "https://leetcode.com/problems/minimum-moves-to-balance-circular-array/"
+    },
+    "2026-12-24": {
+      "difficulty": "Medium",
+      "id": "319",
+      "is_daily": true,
+      "slug": "bulb-switcher",
+      "tags": [
+        "Math",
+        "Brainteaser"
+      ],
+      "title": "Bulb Switcher",
+      "url": "https://leetcode.com/problems/bulb-switcher/"
     }
   },
   "sent_slugs": [
@@ -299,6 +298,7 @@
     "sum-of-subarray-ranges",
     "maximize-area-of-square-hole-in-grid",
     "interval-list-intersections",
-    "minimum-moves-to-balance-circular-array"
+    "minimum-moves-to-balance-circular-array",
+    "bulb-switcher"
   ]
 }
