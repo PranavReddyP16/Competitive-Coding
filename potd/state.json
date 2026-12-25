@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-10": {
-      "key": "2040-A",
-      "lc_easy": {
-        "id": "2980",
-        "slug": "check-if-bitwise-or-has-trailing-zeros",
-        "tags": [
-          "Array",
-          "Bit Manipulation"
-        ],
-        "title": "Check if Bitwise OR Has Trailing Zeros",
-        "url": "https://leetcode.com/problems/check-if-bitwise-or-has-trailing-zeros/"
-      },
-      "name": "Game of Division",
-      "rating": 800,
-      "solvers": 24991,
-      "tags": [
-        "games",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2040/A",
-      "year": 2024
-    },
     "2026-12-11": {
       "key": "2038-J",
       "lc_easy": {
@@ -351,6 +329,33 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2167/A",
       "year": 2025
+    },
+    "2026-12-25": {
+      "key": "2048-B",
+      "lc_easy": {
+        "id": "914",
+        "slug": "x-of-a-kind-in-a-deck-of-cards",
+        "tags": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Counting",
+          "Number Theory",
+          "Euclidean Algorithm",
+          "Greatest Common Divisor"
+        ],
+        "title": "X of a Kind in a Deck of Cards",
+        "url": "https://leetcode.com/problems/x-of-a-kind-in-a-deck-of-cards/"
+      },
+      "name": "Kevin and Permutation",
+      "rating": 900,
+      "solvers": 21298,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2048/B",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -454,7 +459,8 @@
     "verifying-an-alien-dictionary",
     "number-of-steps-to-reduce-a-number-to-zero",
     "find-words-that-can-be-formed-by-characters",
-    "fizz-buzz"
+    "fizz-buzz",
+    "x-of-a-kind-in-a-deck-of-cards"
   ],
   "sent_keys": [
     "1883-A",
@@ -562,12 +568,10 @@
     "2284-A1",
     "2164-A",
     "2156-B",
-    "2167-A"
+    "2167-A",
+    "2048-B"
   ],
   "sent_slots": {
-    "2026-12-10": [
-      8
-    ],
     "2026-12-11": [
       8
     ],
@@ -608,6 +612,9 @@
       8
     ],
     "2026-12-24": [
+      8
+    ],
+    "2026-12-25": [
       8
     ]
   },
