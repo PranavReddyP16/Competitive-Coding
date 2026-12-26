@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-12-11": {
-      "difficulty": "Medium",
-      "id": "3983",
-      "is_daily": true,
-      "slug": "subsequence-after-one-replacement",
-      "tags": [
-        "Two Pointers",
-        "String"
-      ],
-      "title": "Subsequence After One Replacement",
-      "url": "https://leetcode.com/problems/subsequence-after-one-replacement/"
-    },
     "2026-12-12": {
       "difficulty": "Medium",
       "id": "3732",
@@ -193,6 +181,17 @@
       ],
       "title": "Bulb Switcher II",
       "url": "https://leetcode.com/problems/bulb-switcher-ii/"
+    },
+    "2026-12-26": {
+      "difficulty": "Medium",
+      "id": "2924",
+      "is_daily": false,
+      "slug": "find-champion-ii",
+      "tags": [
+        "Graph Theory"
+      ],
+      "title": "Find Champion II",
+      "url": "https://leetcode.com/problems/find-champion-ii/"
     }
   },
   "sent_slugs": [
@@ -301,6 +300,7 @@
     "interval-list-intersections",
     "minimum-moves-to-balance-circular-array",
     "bulb-switcher",
-    "bulb-switcher-ii"
+    "bulb-switcher-ii",
+    "find-champion-ii"
   ]
 }
