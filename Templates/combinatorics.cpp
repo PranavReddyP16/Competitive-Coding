@@ -51,3 +51,4 @@ signed main() {
 // Added: support for walk/descent queries
 // Updated: simplified merge function
 // Added: support for walk/descent queries
+// Optimization: use __builtin_clz for faster operations
