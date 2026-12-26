@@ -1,29 +1,5 @@
 {
   "assigned": {
-    "2026-12-11": {
-      "key": "2038-J",
-      "lc_easy": {
-        "id": "501",
-        "slug": "find-mode-in-binary-search-tree",
-        "tags": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Search Tree",
-          "Binary Tree"
-        ],
-        "title": "Find Mode in Binary Search Tree",
-        "url": "https://leetcode.com/problems/find-mode-in-binary-search-tree/"
-      },
-      "name": "Waiting for...",
-      "rating": 800,
-      "solvers": 9222,
-      "tags": [
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2038/J",
-      "year": 2024
-    },
     "2026-12-12": {
       "key": "2060-C",
       "lc_easy": {
@@ -356,6 +332,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2048/B",
       "year": 2024
+    },
+    "2026-12-26": {
+      "key": "2234-A",
+      "lc_easy": {
+        "id": "3838",
+        "slug": "weighted-word-mapping",
+        "tags": [
+          "Array",
+          "String",
+          "Simulation"
+        ],
+        "title": "Weighted Word Mapping",
+        "url": "https://leetcode.com/problems/weighted-word-mapping/"
+      },
+      "name": "Euclid, Sequence and Two Numbers",
+      "rating": 800,
+      "solvers": 25448,
+      "tags": [
+        "math",
+        "number theory",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2234/A",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -460,7 +460,8 @@
     "number-of-steps-to-reduce-a-number-to-zero",
     "find-words-that-can-be-formed-by-characters",
     "fizz-buzz",
-    "x-of-a-kind-in-a-deck-of-cards"
+    "x-of-a-kind-in-a-deck-of-cards",
+    "weighted-word-mapping"
   ],
   "sent_keys": [
     "1883-A",
@@ -569,12 +570,10 @@
     "2164-A",
     "2156-B",
     "2167-A",
-    "2048-B"
+    "2048-B",
+    "2234-A"
   ],
   "sent_slots": {
-    "2026-12-11": [
-      8
-    ],
     "2026-12-12": [
       8
     ],
@@ -615,6 +614,9 @@
       8
     ],
     "2026-12-25": [
+      8
+    ],
+    "2026-12-26": [
       8
     ]
   },
