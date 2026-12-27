@@ -1,29 +1,5 @@
 {
   "assigned": {
-    "2026-12-12": {
-      "key": "2060-C",
-      "lc_easy": {
-        "id": "724",
-        "slug": "find-pivot-index",
-        "tags": [
-          "Array",
-          "Prefix Sum"
-        ],
-        "title": "Find Pivot Index",
-        "url": "https://leetcode.com/problems/find-pivot-index/"
-      },
-      "name": "Game of Mathletes",
-      "rating": 900,
-      "solvers": 33869,
-      "tags": [
-        "games",
-        "greedy",
-        "sortings",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2060/C",
-      "year": 2025
-    },
     "2026-12-13": {
       "key": "2026-A",
       "lc_easy": {
@@ -356,6 +332,26 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2234/A",
       "year": 2026
+    },
+    "2026-12-27": {
+      "key": "2277-A",
+      "lc_easy": {
+        "id": "1791",
+        "slug": "find-center-of-star-graph",
+        "tags": [
+          "Graph Theory"
+        ],
+        "title": "Find Center of Star Graph",
+        "url": "https://leetcode.com/problems/find-center-of-star-graph/"
+      },
+      "name": "Subset Selecting",
+      "rating": 800,
+      "solvers": 11996,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2277/A",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -461,7 +457,8 @@
     "find-words-that-can-be-formed-by-characters",
     "fizz-buzz",
     "x-of-a-kind-in-a-deck-of-cards",
-    "weighted-word-mapping"
+    "weighted-word-mapping",
+    "find-center-of-star-graph"
   ],
   "sent_keys": [
     "1883-A",
@@ -571,12 +568,10 @@
     "2156-B",
     "2167-A",
     "2048-B",
-    "2234-A"
+    "2234-A",
+    "2277-A"
   ],
   "sent_slots": {
-    "2026-12-12": [
-      8
-    ],
     "2026-12-13": [
       8
     ],
@@ -617,6 +612,9 @@
       8
     ],
     "2026-12-26": [
+      8
+    ],
+    "2026-12-27": [
       8
     ]
   },
