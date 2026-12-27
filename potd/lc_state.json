@@ -1,19 +1,5 @@
 {
   "assigned": {
-    "2026-12-12": {
-      "difficulty": "Medium",
-      "id": "3732",
-      "is_daily": true,
-      "slug": "maximum-product-of-three-elements-after-one-replacement",
-      "tags": [
-        "Array",
-        "Math",
-        "Greedy",
-        "Sorting"
-      ],
-      "title": "Maximum Product of Three Elements After One Replacement",
-      "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/"
-    },
     "2026-12-13": {
       "difficulty": "Medium",
       "id": "447",
@@ -192,6 +178,19 @@
       ],
       "title": "Find Champion II",
       "url": "https://leetcode.com/problems/find-champion-ii/"
+    },
+    "2026-12-27": {
+      "difficulty": "Medium",
+      "id": "2",
+      "is_daily": false,
+      "slug": "add-two-numbers",
+      "tags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "title": "Add Two Numbers",
+      "url": "https://leetcode.com/problems/add-two-numbers/"
     }
   },
   "sent_slugs": [
@@ -301,6 +300,7 @@
     "minimum-moves-to-balance-circular-array",
     "bulb-switcher",
     "bulb-switcher-ii",
-    "find-champion-ii"
+    "find-champion-ii",
+    "add-two-numbers"
   ]
 }
