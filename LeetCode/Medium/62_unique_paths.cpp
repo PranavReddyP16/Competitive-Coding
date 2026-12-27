@@ -8,3 +8,4 @@ int main(){return 0;}
 // 7291
 // 3276
 // 1969
+// refactored: simplified main logic
