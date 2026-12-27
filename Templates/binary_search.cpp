@@ -57,3 +57,4 @@ signed main() {
 // Added: support for walk/descent queries
 // Note: O(log n) per operation, O(n) build
 // Added: support for walk/descent queries
+// Variant: supports range update with lazy propagation
