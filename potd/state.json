@@ -1,28 +1,5 @@
 {
   "assigned": {
-    "2026-12-13": {
-      "key": "2026-A",
-      "lc_easy": {
-        "id": "824",
-        "slug": "goat-latin",
-        "tags": [
-          "String"
-        ],
-        "title": "Goat Latin",
-        "url": "https://leetcode.com/problems/goat-latin/"
-      },
-      "name": "Perpendicular Segments",
-      "rating": 900,
-      "solvers": 20907,
-      "tags": [
-        "constructive algorithms",
-        "geometry",
-        "greedy",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2026/A",
-      "year": 2024
-    },
     "2026-12-14": {
       "key": "1861-A",
       "lc_easy": {
@@ -352,6 +329,26 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2277/A",
       "year": 2026
+    },
+    "2026-12-28": {
+      "key": "2244-B",
+      "lc_easy": {
+        "id": "4083",
+        "slug": "minimum-deletions-to-make-array-sharp",
+        "tags": [],
+        "title": "Minimum Deletions to Make Array Sharp",
+        "url": "https://leetcode.com/problems/minimum-deletions-to-make-array-sharp/"
+      },
+      "name": "Nikita and Books",
+      "rating": 800,
+      "solvers": 26633,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2244/B",
+      "year": 2026
     }
   },
   "lc_sent_slugs": [
@@ -458,7 +455,8 @@
     "fizz-buzz",
     "x-of-a-kind-in-a-deck-of-cards",
     "weighted-word-mapping",
-    "find-center-of-star-graph"
+    "find-center-of-star-graph",
+    "minimum-deletions-to-make-array-sharp"
   ],
   "sent_keys": [
     "1883-A",
@@ -569,12 +567,10 @@
     "2167-A",
     "2048-B",
     "2234-A",
-    "2277-A"
+    "2277-A",
+    "2244-B"
   ],
   "sent_slots": {
-    "2026-12-13": [
-      8
-    ],
     "2026-12-14": [
       8
     ],
@@ -615,6 +611,9 @@
       8
     ],
     "2026-12-27": [
+      8
+    ],
+    "2026-12-28": [
       8
     ]
   },
