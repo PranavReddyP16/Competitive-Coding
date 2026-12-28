@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-13": {
-      "difficulty": "Medium",
-      "id": "447",
-      "is_daily": false,
-      "slug": "number-of-boomerangs",
-      "tags": [
-        "Array",
-        "Hash Table",
-        "Math"
-      ],
-      "title": "Number of Boomerangs",
-      "url": "https://leetcode.com/problems/number-of-boomerangs/"
-    },
     "2026-12-14": {
       "difficulty": "Medium",
       "id": "2530",
@@ -191,6 +178,18 @@
       ],
       "title": "Add Two Numbers",
       "url": "https://leetcode.com/problems/add-two-numbers/"
+    },
+    "2026-12-28": {
+      "difficulty": "Medium",
+      "id": "3964",
+      "is_daily": true,
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Minimum Lights to Illuminate a Road",
+      "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
     }
   },
   "sent_slugs": [
@@ -301,6 +300,7 @@
     "bulb-switcher",
     "bulb-switcher-ii",
     "find-champion-ii",
-    "add-two-numbers"
+    "add-two-numbers",
+    "minimum-lights-to-illuminate-a-road"
   ]
 }
