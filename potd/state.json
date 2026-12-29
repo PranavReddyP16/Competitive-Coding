@@ -1,27 +1,5 @@
 {
   "assigned": {
-    "2026-12-14": {
-      "key": "1861-A",
-      "lc_easy": {
-        "id": "1974",
-        "slug": "minimum-time-to-type-word-using-special-typewriter",
-        "tags": [
-          "String",
-          "Greedy"
-        ],
-        "title": "Minimum Time to Type Word Using Special Typewriter",
-        "url": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/"
-      },
-      "name": "Prime Deletion",
-      "rating": 800,
-      "solvers": 26379,
-      "tags": [
-        "constructive algorithms",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1861/A",
-      "year": 2023
-    },
     "2026-12-15": {
       "key": "1992-A",
       "lc_easy": {
@@ -349,6 +327,27 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2244/B",
       "year": 2026
+    },
+    "2026-12-29": {
+      "key": "2060-B",
+      "lc_easy": {
+        "id": "3285",
+        "slug": "find-indices-of-stable-mountains",
+        "tags": [
+          "Array"
+        ],
+        "title": "Find Indices of Stable Mountains",
+        "url": "https://leetcode.com/problems/find-indices-of-stable-mountains/"
+      },
+      "name": "Farmer John's Card Game",
+      "rating": 1000,
+      "solvers": 29563,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2060/B",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -456,7 +455,8 @@
     "x-of-a-kind-in-a-deck-of-cards",
     "weighted-word-mapping",
     "find-center-of-star-graph",
-    "minimum-deletions-to-make-array-sharp"
+    "minimum-deletions-to-make-array-sharp",
+    "find-indices-of-stable-mountains"
   ],
   "sent_keys": [
     "1883-A",
@@ -568,12 +568,10 @@
     "2048-B",
     "2234-A",
     "2277-A",
-    "2244-B"
+    "2244-B",
+    "2060-B"
   ],
   "sent_slots": {
-    "2026-12-14": [
-      8
-    ],
     "2026-12-15": [
       8
     ],
@@ -614,6 +612,9 @@
       8
     ],
     "2026-12-28": [
+      8
+    ],
+    "2026-12-29": [
       8
     ]
   },
