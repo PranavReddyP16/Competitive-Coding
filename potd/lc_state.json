@@ -1,18 +1,5 @@
 {
   "assigned": {
-    "2026-12-14": {
-      "difficulty": "Medium",
-      "id": "2530",
-      "is_daily": false,
-      "slug": "maximal-score-after-applying-k-operations",
-      "tags": [
-        "Array",
-        "Greedy",
-        "Heap (Priority Queue)"
-      ],
-      "title": "Maximal Score After Applying K Operations",
-      "url": "https://leetcode.com/problems/maximal-score-after-applying-k-operations/"
-    },
     "2026-12-15": {
       "difficulty": "Medium",
       "id": "1992",
@@ -190,6 +177,18 @@
       ],
       "title": "Minimum Lights to Illuminate a Road",
       "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
+    },
+    "2026-12-29": {
+      "difficulty": "Medium",
+      "id": "998",
+      "is_daily": false,
+      "slug": "maximum-binary-tree-ii",
+      "tags": [
+        "Tree",
+        "Binary Tree"
+      ],
+      "title": "Maximum Binary Tree II",
+      "url": "https://leetcode.com/problems/maximum-binary-tree-ii/"
     }
   },
   "sent_slugs": [
@@ -301,6 +300,7 @@
     "bulb-switcher-ii",
     "find-champion-ii",
     "add-two-numbers",
-    "minimum-lights-to-illuminate-a-road"
+    "minimum-lights-to-illuminate-a-road",
+    "maximum-binary-tree-ii"
   ]
 }
