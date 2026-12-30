@@ -60,3 +60,4 @@ signed main() {
 // Variant: supports range update with lazy propagation
 // Updated: simplified merge function
 // Note: O(log n) per operation, O(n) build
+// Optimization: use __builtin_clz for faster operations
