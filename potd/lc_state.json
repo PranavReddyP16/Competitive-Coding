@@ -1,19 +1,5 @@
 {
   "assigned": {
-    "2026-12-15": {
-      "difficulty": "Medium",
-      "id": "1992",
-      "is_daily": true,
-      "slug": "find-all-groups-of-farmland",
-      "tags": [
-        "Array",
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Matrix"
-      ],
-      "title": "Find All Groups of Farmland",
-      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
-    },
     "2026-12-16": {
       "difficulty": "Medium",
       "id": "3738",
@@ -189,6 +175,19 @@
       ],
       "title": "Maximum Binary Tree II",
       "url": "https://leetcode.com/problems/maximum-binary-tree-ii/"
+    },
+    "2026-12-30": {
+      "difficulty": "Medium",
+      "id": "1219",
+      "is_daily": false,
+      "slug": "path-with-maximum-gold",
+      "tags": [
+        "Array",
+        "Backtracking",
+        "Matrix"
+      ],
+      "title": "Path with Maximum Gold",
+      "url": "https://leetcode.com/problems/path-with-maximum-gold/"
     }
   },
   "sent_slugs": [
@@ -301,6 +300,7 @@
     "find-champion-ii",
     "add-two-numbers",
     "minimum-lights-to-illuminate-a-road",
-    "maximum-binary-tree-ii"
+    "maximum-binary-tree-ii",
+    "path-with-maximum-gold"
   ]
 }
