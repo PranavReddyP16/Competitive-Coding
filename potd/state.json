@@ -1,30 +1,5 @@
 {
   "assigned": {
-    "2026-12-15": {
-      "key": "1992-A",
-      "lc_easy": {
-        "id": "3707",
-        "slug": "equal-score-substrings",
-        "tags": [
-          "String",
-          "Prefix Sum"
-        ],
-        "title": "Equal Score Substrings",
-        "url": "https://leetcode.com/problems/equal-score-substrings/"
-      },
-      "name": "Only Pluses",
-      "rating": 800,
-      "solvers": 50993,
-      "tags": [
-        "brute force",
-        "constructive algorithms",
-        "greedy",
-        "math",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1992/A",
-      "year": 2024
-    },
     "2026-12-16": {
       "key": "1862-A",
       "lc_easy": {
@@ -348,6 +323,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2060/B",
       "year": 2025
+    },
+    "2026-12-30": {
+      "key": "2002-B",
+      "lc_easy": {
+        "id": "2716",
+        "slug": "minimize-string-length",
+        "tags": [
+          "Hash Table",
+          "String"
+        ],
+        "title": "Minimize String Length",
+        "url": "https://leetcode.com/problems/minimize-string-length/"
+      },
+      "name": "Removals Game",
+      "rating": 1000,
+      "solvers": 23865,
+      "tags": [
+        "constructive algorithms",
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2002/B",
+      "year": 2024
     }
   },
   "lc_sent_slugs": [
@@ -456,7 +453,8 @@
     "weighted-word-mapping",
     "find-center-of-star-graph",
     "minimum-deletions-to-make-array-sharp",
-    "find-indices-of-stable-mountains"
+    "find-indices-of-stable-mountains",
+    "minimize-string-length"
   ],
   "sent_keys": [
     "1883-A",
@@ -569,12 +567,10 @@
     "2234-A",
     "2277-A",
     "2244-B",
-    "2060-B"
+    "2060-B",
+    "2002-B"
   ],
   "sent_slots": {
-    "2026-12-15": [
-      8
-    ],
     "2026-12-16": [
       8
     ],
@@ -615,6 +611,9 @@
       8
     ],
     "2026-12-29": [
+      8
+    ],
+    "2026-12-30": [
       8
     ]
   },
