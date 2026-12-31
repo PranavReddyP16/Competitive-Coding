@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-12-16": {
-      "difficulty": "Medium",
-      "id": "3738",
-      "is_daily": true,
-      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
-      "tags": [
-        "Array",
-        "Dynamic Programming"
-      ],
-      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-      "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
-    },
     "2026-12-17": {
       "difficulty": "Medium",
       "id": "3872",
@@ -188,6 +176,19 @@
       ],
       "title": "Path with Maximum Gold",
       "url": "https://leetcode.com/problems/path-with-maximum-gold/"
+    },
+    "2026-12-31": {
+      "difficulty": "Medium",
+      "id": "2768",
+      "is_daily": false,
+      "slug": "number-of-black-blocks",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Enumeration"
+      ],
+      "title": "Number of Black Blocks",
+      "url": "https://leetcode.com/problems/number-of-black-blocks/"
     }
   },
   "sent_slugs": [
@@ -301,6 +302,7 @@
     "add-two-numbers",
     "minimum-lights-to-illuminate-a-road",
     "maximum-binary-tree-ii",
-    "path-with-maximum-gold"
+    "path-with-maximum-gold",
+    "number-of-black-blocks"
   ]
 }
