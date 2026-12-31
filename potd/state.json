@@ -1,32 +1,5 @@
 {
   "assigned": {
-    "2026-12-16": {
-      "key": "1862-A",
-      "lc_easy": {
-        "id": "2389",
-        "slug": "longest-subsequence-with-limited-sum",
-        "tags": [
-          "Array",
-          "Binary Search",
-          "Greedy",
-          "Sorting",
-          "Prefix Sum"
-        ],
-        "title": "Longest Subsequence With Limited Sum",
-        "url": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/"
-      },
-      "name": "Gift Carpet",
-      "rating": 800,
-      "solvers": 37118,
-      "tags": [
-        "dp",
-        "greedy",
-        "implementation",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1862/A",
-      "year": 2023
-    },
     "2026-12-17": {
       "key": "2148-A",
       "lc_easy": {
@@ -345,6 +318,30 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2002/B",
       "year": 2024
+    },
+    "2026-12-31": {
+      "key": "1792-A",
+      "lc_easy": {
+        "id": "1051",
+        "slug": "height-checker",
+        "tags": [
+          "Array",
+          "Sorting",
+          "Counting Sort",
+          "Bubble Sort"
+        ],
+        "title": "Height Checker",
+        "url": "https://leetcode.com/problems/height-checker/"
+      },
+      "name": "GamingForces",
+      "rating": 800,
+      "solvers": 31854,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1792/A",
+      "year": 2023
     }
   },
   "lc_sent_slugs": [
@@ -454,7 +451,8 @@
     "find-center-of-star-graph",
     "minimum-deletions-to-make-array-sharp",
     "find-indices-of-stable-mountains",
-    "minimize-string-length"
+    "minimize-string-length",
+    "height-checker"
   ],
   "sent_keys": [
     "1883-A",
@@ -568,12 +566,10 @@
     "2277-A",
     "2244-B",
     "2060-B",
-    "2002-B"
+    "2002-B",
+    "1792-A"
   ],
   "sent_slots": {
-    "2026-12-16": [
-      8
-    ],
     "2026-12-17": [
       8
     ],
@@ -614,6 +610,9 @@
       8
     ],
     "2026-12-30": [
+      8
+    ],
+    "2026-12-31": [
       8
     ]
   },
