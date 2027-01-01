@@ -1,29 +1,5 @@
 {
   "assigned": {
-    "2026-12-17": {
-      "key": "2148-A",
-      "lc_easy": {
-        "id": "2399",
-        "slug": "check-distances-between-same-letters",
-        "tags": [
-          "Array",
-          "Hash Table",
-          "String"
-        ],
-        "title": "Check Distances Between Same Letters",
-        "url": "https://leetcode.com/problems/check-distances-between-same-letters/"
-      },
-      "name": "Sublime Sequence",
-      "rating": 800,
-      "solvers": 52017,
-      "tags": [
-        "brute force",
-        "hashing",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2148/A",
-      "year": 2025
-    },
     "2026-12-18": {
       "key": "1816-B",
       "lc_easy": {
@@ -342,6 +318,27 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1792/A",
       "year": 2023
+    },
+    "2027-01-01": {
+      "key": "2175-A",
+      "lc_easy": {
+        "id": "205",
+        "slug": "isomorphic-strings",
+        "tags": [
+          "Hash Table",
+          "String"
+        ],
+        "title": "Isomorphic Strings",
+        "url": "https://leetcode.com/problems/isomorphic-strings/"
+      },
+      "name": "Little Fairy's Painting",
+      "rating": 800,
+      "solvers": 20036,
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2175/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -452,7 +449,8 @@
     "minimum-deletions-to-make-array-sharp",
     "find-indices-of-stable-mountains",
     "minimize-string-length",
-    "height-checker"
+    "height-checker",
+    "isomorphic-strings"
   ],
   "sent_keys": [
     "1883-A",
@@ -567,12 +565,10 @@
     "2244-B",
     "2060-B",
     "2002-B",
-    "1792-A"
+    "1792-A",
+    "2175-A"
   ],
   "sent_slots": {
-    "2026-12-17": [
-      8
-    ],
     "2026-12-18": [
       8
     ],
@@ -613,6 +609,9 @@
       8
     ],
     "2026-12-31": [
+      8
+    ],
+    "2027-01-01": [
       8
     ]
   },
