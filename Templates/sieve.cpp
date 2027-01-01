@@ -66,3 +66,4 @@ int main() {
 // Added: support for walk/descent queries
 // Note: O(log n) per operation, O(n) build
 // Added: support for walk/descent queries
+// Extension: works with any associative operation
