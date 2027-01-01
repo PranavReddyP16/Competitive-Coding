@@ -1,17 +1,5 @@
 {
   "assigned": {
-    "2026-12-17": {
-      "difficulty": "Medium",
-      "id": "3872",
-      "is_daily": true,
-      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
-      "tags": [
-        "Array",
-        "Enumeration"
-      ],
-      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-      "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/"
-    },
     "2026-12-18": {
       "difficulty": "Medium",
       "id": "1638",
@@ -189,6 +177,19 @@
       ],
       "title": "Number of Black Blocks",
       "url": "https://leetcode.com/problems/number-of-black-blocks/"
+    },
+    "2027-01-01": {
+      "difficulty": "Medium",
+      "id": "3325",
+      "is_daily": false,
+      "slug": "count-substrings-with-k-frequency-characters-i",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Count Substrings With K-Frequency Characters I",
+      "url": "https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/"
     }
   },
   "sent_slugs": [
@@ -303,6 +304,7 @@
     "minimum-lights-to-illuminate-a-road",
     "maximum-binary-tree-ii",
     "path-with-maximum-gold",
-    "number-of-black-blocks"
+    "number-of-black-blocks",
+    "count-substrings-with-k-frequency-characters-i"
   ]
 }
