@@ -1,19 +1,5 @@
 {
   "assigned": {
-    "2026-12-18": {
-      "difficulty": "Medium",
-      "id": "1638",
-      "is_daily": false,
-      "slug": "count-substrings-that-differ-by-one-character",
-      "tags": [
-        "Hash Table",
-        "String",
-        "Dynamic Programming",
-        "Enumeration"
-      ],
-      "title": "Count Substrings That Differ by One Character",
-      "url": "https://leetcode.com/problems/count-substrings-that-differ-by-one-character/"
-    },
     "2026-12-19": {
       "difficulty": "Medium",
       "id": "2064",
@@ -190,6 +176,21 @@
       ],
       "title": "Count Substrings With K-Frequency Characters I",
       "url": "https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/"
+    },
+    "2027-01-02": {
+      "difficulty": "Medium",
+      "id": "3572",
+      "is_daily": false,
+      "slug": "maximize-ysum-by-picking-a-triplet-of-distinct-xvalues",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)"
+      ],
+      "title": "Maximize Y\u2011Sum by Picking a Triplet of Distinct X\u2011Values",
+      "url": "https://leetcode.com/problems/maximize-ysum-by-picking-a-triplet-of-distinct-xvalues/"
     }
   },
   "sent_slugs": [
@@ -305,6 +306,7 @@
     "maximum-binary-tree-ii",
     "path-with-maximum-gold",
     "number-of-black-blocks",
-    "count-substrings-with-k-frequency-characters-i"
+    "count-substrings-with-k-frequency-characters-i",
+    "maximize-ysum-by-picking-a-triplet-of-distinct-xvalues"
   ]
 }
