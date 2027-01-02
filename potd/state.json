@@ -1,24 +1,5 @@
 {
   "assigned": {
-    "2026-12-18": {
-      "key": "1816-B",
-      "lc_easy": {
-        "id": "4125",
-        "slug": "find-the-mirror-exception",
-        "tags": [],
-        "title": "Find the Mirror Exception",
-        "url": "https://leetcode.com/problems/find-the-mirror-exception/"
-      },
-      "name": "Grid Reconstruction",
-      "rating": 1000,
-      "solvers": 17035,
-      "tags": [
-        "constructive algorithms",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1816/B",
-      "year": 2023
-    },
     "2026-12-19": {
       "key": "2140-B",
       "lc_easy": {
@@ -339,6 +320,28 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2175/A",
       "year": 2025
+    },
+    "2027-01-02": {
+      "key": "2171-A",
+      "lc_easy": {
+        "id": "3178",
+        "slug": "find-the-child-who-has-the-ball-after-k-seconds",
+        "tags": [
+          "Math",
+          "Simulation"
+        ],
+        "title": "Find the Child Who Has the Ball After K Seconds",
+        "url": "https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds/"
+      },
+      "name": "Shizuku Hoshikawa and Farm Legs",
+      "rating": 800,
+      "solvers": 39857,
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2171/A",
+      "year": 2025
     }
   },
   "lc_sent_slugs": [
@@ -450,7 +453,8 @@
     "find-indices-of-stable-mountains",
     "minimize-string-length",
     "height-checker",
-    "isomorphic-strings"
+    "isomorphic-strings",
+    "find-the-child-who-has-the-ball-after-k-seconds"
   ],
   "sent_keys": [
     "1883-A",
@@ -566,12 +570,10 @@
     "2060-B",
     "2002-B",
     "1792-A",
-    "2175-A"
+    "2175-A",
+    "2171-A"
   ],
   "sent_slots": {
-    "2026-12-18": [
-      8
-    ],
     "2026-12-19": [
       8
     ],
@@ -612,6 +614,9 @@
       8
     ],
     "2027-01-01": [
+      8
+    ],
+    "2027-01-02": [
       8
     ]
   },
